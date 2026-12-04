@@ -1,9 +1,9 @@
 {
- "generado_utc": "2026-12-04T00:02:01+00:00",
+ "generado_utc": "2026-12-04T00:31:53+00:00",
  "formato": "docs/aprendizaje_continuo.md",
  "salud": {
   "version": 1,
-  "calculado_utc": "2026-12-04T00:02:01+00:00",
+  "calculado_utc": "2026-12-04T00:31:53+00:00",
   "nota": {
    "nivel": "rojo",
    "motivo": "Brier 0.147 peor que la climatologia 0.047 en 9 noches",
@@ -61,7 +61,7 @@
    "techo": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-04T00:01:42+00:00",
+    "ultima_utc": "2026-12-04T00:31:35+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 37,
     "esperadas_dia": 36,
@@ -79,7 +79,7 @@
    "cloudwatcher": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-04T00:01:01+00:00",
+    "ultima_utc": "2026-12-04T00:30:18+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 37,
     "esperadas_dia": 34,
@@ -97,7 +97,7 @@
    "estacion": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-04T00:00:07+00:00",
+    "ultima_utc": "2026-12-04T00:30:07+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 37,
     "esperadas_dia": 36,
@@ -115,7 +115,7 @@
    "fotometro": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-04T00:01:38+00:00",
+    "ultima_utc": "2026-12-04T00:31:40+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 790,
     "esperadas_dia": 600,
@@ -132,9 +132,9 @@
    },
    "allsky": {
     "nivel": "aviso",
-    "motivo": "ultima lectura hace 6.5 h (aviso > 6 h)",
+    "motivo": "ultima lectura hace 7.0 h (aviso > 6 h)",
     "ultima_utc": "2026-12-03T17:33:59+00:00",
-    "edad_h": 6.5,
+    "edad_h": 7.0,
     "lecturas_ayer": 4067,
     "esperadas_dia": 4800,
     "fraccion": 0.85,
