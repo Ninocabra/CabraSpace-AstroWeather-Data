@@ -1,9 +1,9 @@
 {
- "generado_utc": "2026-12-11T23:03:10+00:00",
+ "generado_utc": "2026-12-11T23:32:32+00:00",
  "formato": "docs/aprendizaje_continuo.md",
  "salud": {
   "version": 1,
-  "calculado_utc": "2026-12-11T23:03:10+00:00",
+  "calculado_utc": "2026-12-11T23:32:32+00:00",
   "nota": {
    "nivel": "ok",
    "motivo": "BSS +0.72 y acierto 1.00 contra 0.86",
@@ -61,7 +61,7 @@
    "techo": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-11T23:01:49+00:00",
+    "ultima_utc": "2026-12-11T23:31:17+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 35,
     "esperadas_dia": 36,
@@ -79,7 +79,7 @@
    "cloudwatcher": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-11T23:00:38+00:00",
+    "ultima_utc": "2026-12-11T23:30:40+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 36,
     "esperadas_dia": 34,
@@ -97,7 +97,7 @@
    "estacion": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-11T23:00:12+00:00",
+    "ultima_utc": "2026-12-11T23:30:07+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 35,
     "esperadas_dia": 36,
@@ -115,7 +115,7 @@
    "fotometro": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-11T23:01:39+00:00",
+    "ultima_utc": "2026-12-11T23:30:52+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 796,
     "esperadas_dia": 600,
@@ -132,9 +132,9 @@
    },
    "allsky": {
     "nivel": "rojo",
-    "motivo": "1873 lecturas el 10-12 de 4800 esperadas (39%); ultima lectura hace 37.5 h (aviso > 6 h)",
+    "motivo": "1873 lecturas el 10-12 de 4800 esperadas (39%); ultima lectura hace 38.0 h (aviso > 6 h)",
     "ultima_utc": "2026-12-10T09:31:37+00:00",
-    "edad_h": 37.5,
+    "edad_h": 38.0,
     "lecturas_ayer": 1873,
     "esperadas_dia": 4800,
     "fraccion": 0.39,
