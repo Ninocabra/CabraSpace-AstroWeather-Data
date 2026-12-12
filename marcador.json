@@ -1,9 +1,9 @@
 {
- "generado_utc": "2026-12-12T16:34:51+00:00",
+ "generado_utc": "2026-12-12T17:03:01+00:00",
  "formato": "docs/aprendizaje_continuo.md",
  "salud": {
   "version": 1,
-  "calculado_utc": "2026-12-12T16:34:51+00:00",
+  "calculado_utc": "2026-12-12T17:03:01+00:00",
   "nota": {
    "nivel": "ok",
    "motivo": "BSS +0.72 y acierto 1.00 contra 0.85",
@@ -61,8 +61,8 @@
    "techo": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-12T16:31:36+00:00",
-    "edad_h": 0.1,
+    "ultima_utc": "2026-12-12T17:01:45+00:00",
+    "edad_h": 0.0,
     "lecturas_ayer": 37,
     "esperadas_dia": 36,
     "fraccion": 1.03,
@@ -79,8 +79,8 @@
    "cloudwatcher": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-12T16:30:46+00:00",
-    "edad_h": 0.1,
+    "ultima_utc": "2026-12-12T17:00:52+00:00",
+    "edad_h": 0.0,
     "lecturas_ayer": 37,
     "esperadas_dia": 34,
     "fraccion": 1.09,
@@ -97,8 +97,8 @@
    "estacion": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-12T16:30:07+00:00",
-    "edad_h": 0.1,
+    "ultima_utc": "2026-12-12T17:00:08+00:00",
+    "edad_h": 0.0,
     "lecturas_ayer": 37,
     "esperadas_dia": 36,
     "fraccion": 1.03,
@@ -116,7 +116,7 @@
     "nivel": "ok",
     "motivo": "al dia",
     "ultima_utc": "2026-12-12T06:44:57+00:00",
-    "edad_h": 9.8,
+    "edad_h": 10.3,
     "lecturas_ayer": 800,
     "esperadas_dia": 600,
     "fraccion": 1.33,
@@ -132,9 +132,9 @@
    },
    "allsky": {
     "nivel": "rojo",
-    "motivo": "0 lecturas el 11-12 de 4800 esperadas (0%); ultima lectura hace 55.1 h (aviso > 6 h)",
+    "motivo": "0 lecturas el 11-12 de 4800 esperadas (0%); ultima lectura hace 55.5 h (aviso > 6 h)",
     "ultima_utc": "2026-12-10T09:31:37+00:00",
-    "edad_h": 55.1,
+    "edad_h": 55.5,
     "lecturas_ayer": 0,
     "esperadas_dia": 4800,
     "fraccion": 0.0,
