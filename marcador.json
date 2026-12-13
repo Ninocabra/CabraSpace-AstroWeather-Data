@@ -1,161 +1,161 @@
 {
- "generado_utc": "2026-12-12T23:32:39+00:00",
+ "generado_utc": "2026-12-13T00:02:58+00:00",
  "formato": "docs/aprendizaje_continuo.md",
  "salud": {
   "version": 1,
-  "calculado_utc": "2026-12-12T23:32:39+00:00",
+  "calculado_utc": "2026-12-13T00:02:58+00:00",
   "nota": {
    "nivel": "ok",
-   "motivo": "BSS +0.72 y acierto 1.00 contra 0.86",
+   "motivo": "BSS +0.81 y acierto 1.00 contra 0.85",
    "ventana_noches": 14,
    "d0": {
-    "desde": "2026-11-28",
-    "hasta": "2026-12-11",
-    "noches": 14,
-    "aciertos": 12,
+    "desde": "2026-11-29",
+    "hasta": "2026-12-12",
+    "noches": 13,
+    "aciertos": 11,
     "falsas_alarmas": 0,
     "sorpresas": 0,
     "cierres_bien": 2,
     "acierto": 1.0,
-    "acierto_climatologia": 0.857,
-    "brier": 0.035,
-    "brier_climatologia": 0.126,
-    "bss": 0.722,
+    "acierto_climatologia": 0.846,
+    "brier": 0.025,
+    "brier_climatologia": 0.133,
+    "bss": 0.808,
     "bss_ic90": [
-     0.222,
-     0.877
+     0.437,
+     0.903
     ],
-    "climatologia_p": 0.795,
-    "climatologia_fuente": "noches anteriores a la ventana (n=78)",
-    "p_media": 0.739,
-    "abrio_frac": 0.857,
+    "climatologia_p": 0.797,
+    "climatologia_fuente": "noches anteriores a la ventana (n=79)",
+    "p_media": 0.749,
+    "abrio_frac": 0.846,
     "nivel": "ok",
-    "motivo": "BSS +0.72 y acierto 1.00 contra 0.86"
+    "motivo": "BSS +0.81 y acierto 1.00 contra 0.85"
    },
    "dm1": {
-    "desde": "2026-11-28",
-    "hasta": "2026-12-11",
-    "noches": 14,
-    "aciertos": 12,
+    "desde": "2026-11-29",
+    "hasta": "2026-12-12",
+    "noches": 13,
+    "aciertos": 11,
     "falsas_alarmas": 1,
     "sorpresas": 0,
     "cierres_bien": 1,
-    "acierto": 0.929,
-    "acierto_climatologia": 0.857,
-    "brier": 0.073,
-    "brier_climatologia": 0.127,
-    "bss": 0.428,
+    "acierto": 0.923,
+    "acierto_climatologia": 0.846,
+    "brier": 0.077,
+    "brier_climatologia": 0.133,
+    "bss": 0.422,
     "bss_ic90": [
-     0.104,
-     0.792
+     0.082,
+     0.8
     ],
-    "climatologia_p": 0.789,
-    "climatologia_fuente": "noches anteriores a la ventana (n=76)",
-    "p_media": 0.872,
-    "abrio_frac": 0.857,
+    "climatologia_p": 0.792,
+    "climatologia_fuente": "noches anteriores a la ventana (n=77)",
+    "p_media": 0.873,
+    "abrio_frac": 0.846,
     "nivel": "ok",
-    "motivo": "BSS +0.43 y acierto 0.93 contra 0.86"
+    "motivo": "BSS +0.42 y acierto 0.92 contra 0.85"
    }
   },
   "sensores": {
    "techo": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-12T23:31:24+00:00",
+    "ultima_utc": "2026-12-13T00:01:42+00:00",
     "edad_h": 0.0,
-    "lecturas_ayer": 37,
+    "lecturas_ayer": 36,
     "esperadas_dia": 36,
-    "fraccion": 1.03,
+    "fraccion": 1.0,
     "ultimos_dias": {
-     "2026-12-05": 38,
      "2026-12-06": 38,
      "2026-12-07": 35,
      "2026-12-08": 36,
      "2026-12-09": 37,
      "2026-12-10": 35,
-     "2026-12-11": 37
+     "2026-12-11": 37,
+     "2026-12-12": 36
     }
    },
    "cloudwatcher": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-12T23:30:41+00:00",
+    "ultima_utc": "2026-12-13T00:00:43+00:00",
     "edad_h": 0.0,
-    "lecturas_ayer": 37,
+    "lecturas_ayer": 36,
     "esperadas_dia": 34,
-    "fraccion": 1.09,
+    "fraccion": 1.06,
     "ultimos_dias": {
-     "2026-12-05": 38,
      "2026-12-06": 38,
      "2026-12-07": 23,
      "2026-12-08": 36,
      "2026-12-09": 37,
      "2026-12-10": 36,
-     "2026-12-11": 37
+     "2026-12-11": 37,
+     "2026-12-12": 36
     }
    },
    "estacion": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-12T23:30:08+00:00",
+    "ultima_utc": "2026-12-13T00:00:07+00:00",
     "edad_h": 0.0,
-    "lecturas_ayer": 37,
+    "lecturas_ayer": 36,
     "esperadas_dia": 36,
-    "fraccion": 1.03,
+    "fraccion": 1.0,
     "ultimos_dias": {
-     "2026-12-05": 38,
      "2026-12-06": 38,
      "2026-12-07": 35,
      "2026-12-08": 36,
      "2026-12-09": 37,
      "2026-12-10": 35,
-     "2026-12-11": 37
+     "2026-12-11": 37,
+     "2026-12-12": 36
     }
    },
    "fotometro": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-12T23:31:29+00:00",
+    "ultima_utc": "2026-12-13T00:01:31+00:00",
     "edad_h": 0.0,
-    "lecturas_ayer": 800,
+    "lecturas_ayer": 799,
     "esperadas_dia": 600,
     "fraccion": 1.33,
     "ultimos_dias": {
-     "2026-12-05": 787,
      "2026-12-06": 732,
      "2026-12-07": 662,
      "2026-12-08": 784,
      "2026-12-09": 794,
      "2026-12-10": 796,
-     "2026-12-11": 800
+     "2026-12-11": 800,
+     "2026-12-12": 799
     }
    },
    "allsky": {
     "nivel": "rojo",
-    "motivo": "0 lecturas el 11-12 de 4800 esperadas (0%); ultima lectura hace 62.0 h (aviso > 6 h)",
+    "motivo": "0 lecturas el 12-12 de 4800 esperadas (0%); ultima lectura hace 62.5 h (aviso > 6 h)",
     "ultima_utc": "2026-12-10T09:31:37+00:00",
-    "edad_h": 62.0,
+    "edad_h": 62.5,
     "lecturas_ayer": 0,
     "esperadas_dia": 4800,
     "fraccion": 0.0,
     "ultimos_dias": {
-     "2026-12-05": 4314,
      "2026-12-06": 5339,
      "2026-12-07": 4010,
      "2026-12-08": 4375,
      "2026-12-09": 5938,
      "2026-12-10": 1873,
-     "2026-12-11": 0
+     "2026-12-11": 0,
+     "2026-12-12": 0
     }
    }
   },
   "allsky_corte": {
    "nivel": "ok",
-   "noches_miradas": 5,
-   "noches_con_corte": 3,
+   "noches_miradas": 4,
+   "noches_con_corte": 2,
    "noches_con_corte_temprano": 0,
    "hora_corte_local": 6,
-   "motivo": "corte habitual de la camara hacia las 06 locales en 3 de 5 noches, fuera de la ventana de verdad"
+   "motivo": "corte habitual de la camara hacia las 06 locales en 2 de 4 noches, fuera de la ventana de verdad"
   },
   "curva_techo": {
    "nivel": "ok",
@@ -180,33 +180,6 @@
   "nivel": "rojo"
  },
  "ultimas_noches": [
-  {
-   "noche": "2026-11-28",
-   "techo_abrio": true,
-   "techo_horas": 15.0,
-   "techo_fuente": "tabla aprox",
-   "techo_horas_oscuras": 11.1,
-   "d0": {
-    "p_abrir": 0.599,
-    "abierto": true,
-    "resultado": "acierto",
-    "brier": 0.161,
-    "error_horas": -10.0
-   },
-   "dm1": {
-    "p_abrir": 0.867,
-    "abierto": true,
-    "resultado": "acierto",
-    "brier": 0.018
-   },
-   "despejado": {
-    "fotometro": 1.0,
-    "cloudwatcher": 1.0,
-    "allsky": 1.0,
-    "consenso": 1.0
-   },
-   "voto": "despejada"
-  },
   {
    "noche": "2026-11-29",
    "techo_abrio": true,
