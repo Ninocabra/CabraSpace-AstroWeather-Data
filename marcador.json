@@ -1,9 +1,9 @@
 {
- "generado_utc": "2026-12-16T14:34:47+00:00",
+ "generado_utc": "2026-12-16T16:02:04+00:00",
  "formato": "docs/aprendizaje_continuo.md",
  "salud": {
   "version": 1,
-  "calculado_utc": "2026-12-16T14:34:47+00:00",
+  "calculado_utc": "2026-12-16T16:02:04+00:00",
   "nota": {
    "nivel": "ok",
    "motivo": "BSS +0.83 y acierto 1.00 contra 0.85",
@@ -61,7 +61,7 @@
    "techo": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-16T14:33:54+00:00",
+    "ultima_utc": "2026-12-16T16:01:55+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 35,
     "esperadas_dia": 36,
@@ -79,7 +79,7 @@
    "cloudwatcher": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-16T14:32:12+00:00",
+    "ultima_utc": "2026-12-16T16:00:26+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 35,
     "esperadas_dia": 34,
@@ -97,7 +97,7 @@
    "estacion": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-16T14:32:06+00:00",
+    "ultima_utc": "2026-12-16T16:00:06+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 35,
     "esperadas_dia": 36,
@@ -114,9 +114,9 @@
    },
    "fotometro": {
     "nivel": "aviso",
-    "motivo": "ultima lectura hace 16.4 h (aviso > 16 h)",
+    "motivo": "ultima lectura hace 17.9 h (aviso > 16 h)",
     "ultima_utc": "2026-12-15T22:10:47+00:00",
-    "edad_h": 16.4,
+    "edad_h": 17.9,
     "lecturas_ayer": 692,
     "esperadas_dia": 600,
     "fraccion": 1.15,
@@ -134,7 +134,7 @@
     "nivel": "ok",
     "motivo": "al dia",
     "ultima_utc": "2026-12-16T13:02:07+00:00",
-    "edad_h": 1.5,
+    "edad_h": 3.0,
     "lecturas_ayer": 4298,
     "esperadas_dia": 4800,
     "fraccion": 0.9,
