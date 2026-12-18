@@ -1,9 +1,9 @@
 {
- "generado_utc": "2026-12-18T00:02:08+00:00",
+ "generado_utc": "2026-12-18T01:34:15+00:00",
  "formato": "docs/aprendizaje_continuo.md",
  "salud": {
   "version": 1,
-  "calculado_utc": "2026-12-18T00:02:08+00:00",
+  "calculado_utc": "2026-12-18T01:34:15+00:00",
   "nota": {
    "nivel": "ok",
    "motivo": "BSS +0.63 y acierto 0.92 contra 0.85",
@@ -61,7 +61,7 @@
    "techo": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-18T00:01:58+00:00",
+    "ultima_utc": "2026-12-18T01:31:20+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 38,
     "esperadas_dia": 36,
@@ -79,8 +79,8 @@
    "cloudwatcher": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-18T00:00:38+00:00",
-    "edad_h": 0.0,
+    "ultima_utc": "2026-12-18T01:30:57+00:00",
+    "edad_h": 0.1,
     "lecturas_ayer": 38,
     "esperadas_dia": 34,
     "fraccion": 1.12,
@@ -97,8 +97,8 @@
    "estacion": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-18T00:00:07+00:00",
-    "edad_h": 0.0,
+    "ultima_utc": "2026-12-18T01:30:07+00:00",
+    "edad_h": 0.1,
     "lecturas_ayer": 38,
     "esperadas_dia": 36,
     "fraccion": 1.06,
@@ -115,7 +115,7 @@
    "fotometro": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-18T00:01:35+00:00",
+    "ultima_utc": "2026-12-18T01:33:08+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 779,
     "esperadas_dia": 600,
@@ -131,13 +131,13 @@
     }
    },
    "allsky": {
-    "nivel": "aviso",
-    "motivo": "3441 lecturas el 17-12 de 4800 esperadas (72%)",
-    "ultima_utc": "2026-12-17T20:01:33+00:00",
-    "edad_h": 4.0,
-    "lecturas_ayer": 3441,
+    "nivel": "ok",
+    "motivo": "al dia",
+    "ultima_utc": "2026-12-18T00:34:10+00:00",
+    "edad_h": 1.0,
+    "lecturas_ayer": 3761,
     "esperadas_dia": 4800,
-    "fraccion": 0.72,
+    "fraccion": 0.78,
     "ultimos_dias": {
      "2026-12-11": 0,
      "2026-12-12": 0,
@@ -145,7 +145,7 @@
      "2026-12-14": 4698,
      "2026-12-15": 4298,
      "2026-12-16": 4285,
-     "2026-12-17": 3441
+     "2026-12-17": 3761
     }
    }
   },
@@ -177,7 +177,7 @@
    "auc_aspirante": 1.0,
    "curva_vigente_ajustada": "2026-10-26T22:04:30+00:00"
   },
-  "nivel": "aviso"
+  "nivel": "ok"
  },
  "ultimas_noches": [
   {
