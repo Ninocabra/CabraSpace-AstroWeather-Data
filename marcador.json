@@ -1,9 +1,9 @@
 {
- "generado_utc": "2026-12-19T03:31:45+00:00",
+ "generado_utc": "2026-12-19T04:02:14+00:00",
  "formato": "docs/aprendizaje_continuo.md",
  "salud": {
   "version": 1,
-  "calculado_utc": "2026-12-19T03:31:45+00:00",
+  "calculado_utc": "2026-12-19T04:02:14+00:00",
   "nota": {
    "nivel": "ok",
    "motivo": "BSS +0.73 y acierto 0.92 contra 0.77",
@@ -61,7 +61,7 @@
    "techo": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-19T03:31:37+00:00",
+    "ultima_utc": "2026-12-19T04:01:48+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 36,
     "esperadas_dia": 36,
@@ -78,9 +78,9 @@
    },
    "cloudwatcher": {
     "nivel": "rojo",
-    "motivo": "21 lecturas el 18-12 de 34 esperadas (62%); ultima lectura hace 11.5 h (aviso > 2 h)",
+    "motivo": "21 lecturas el 18-12 de 34 esperadas (62%); ultima lectura hace 12.0 h (aviso > 2 h)",
     "ultima_utc": "2026-12-18T16:00:29+00:00",
-    "edad_h": 11.5,
+    "edad_h": 12.0,
     "lecturas_ayer": 21,
     "esperadas_dia": 34,
     "fraccion": 0.62,
@@ -97,7 +97,7 @@
    "estacion": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-19T03:30:08+00:00",
+    "ultima_utc": "2026-12-19T04:00:07+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 36,
     "esperadas_dia": 36,
@@ -115,7 +115,7 @@
    "fotometro": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-19T03:31:33+00:00",
+    "ultima_utc": "2026-12-19T04:01:35+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 751,
     "esperadas_dia": 600,
@@ -131,13 +131,13 @@
     }
    },
    "allsky": {
-    "nivel": "aviso",
-    "motivo": "3505 lecturas el 18-12 de 4800 esperadas (73%); ultima lectura hace 9.5 h (aviso > 6 h)",
-    "ultima_utc": "2026-12-18T18:01:22+00:00",
-    "edad_h": 9.5,
-    "lecturas_ayer": 3505,
+    "nivel": "ok",
+    "motivo": "al dia",
+    "ultima_utc": "2026-12-19T03:02:10+00:00",
+    "edad_h": 1.0,
+    "lecturas_ayer": 3659,
     "esperadas_dia": 4800,
-    "fraccion": 0.73,
+    "fraccion": 0.76,
     "ultimos_dias": {
      "2026-12-12": 0,
      "2026-12-13": 3784,
@@ -145,7 +145,7 @@
      "2026-12-15": 4298,
      "2026-12-16": 4285,
      "2026-12-17": 3761,
-     "2026-12-18": 3505
+     "2026-12-18": 3659
     }
    }
   },
