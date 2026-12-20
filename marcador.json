@@ -1,67 +1,67 @@
 {
- "generado_utc": "2026-12-20T22:32:26+00:00",
+ "generado_utc": "2026-12-20T23:04:47+00:00",
  "formato": "docs/aprendizaje_continuo.md",
  "salud": {
   "version": 1,
-  "calculado_utc": "2026-12-20T22:32:26+00:00",
+  "calculado_utc": "2026-12-20T23:04:47+00:00",
   "nota": {
    "nivel": "ok",
-   "motivo": "BSS +0.79 y acierto 0.92 contra 0.69",
+   "motivo": "BSS +0.83 y acierto 0.93 contra 0.64",
    "ventana_noches": 14,
    "d0": {
     "desde": "2026-12-06",
     "hasta": "2026-12-19",
-    "noches": 13,
+    "noches": 14,
     "aciertos": 8,
     "falsas_alarmas": 0,
     "sorpresas": 1,
-    "cierres_bien": 4,
-    "acierto": 0.923,
-    "acierto_climatologia": 0.692,
-    "brier": 0.047,
-    "brier_climatologia": 0.228,
-    "bss": 0.794,
+    "cierres_bien": 5,
+    "acierto": 0.929,
+    "acierto_climatologia": 0.643,
+    "brier": 0.044,
+    "brier_climatologia": 0.259,
+    "bss": 0.831,
     "bss_ic90": [
-     0.325,
-     0.944
+     0.51,
+     0.96
     ],
     "climatologia_p": 0.814,
     "climatologia_fuente": "noches anteriores a la ventana (n=86)",
-    "p_media": 0.584,
-    "abrio_frac": 0.692,
+    "p_media": 0.542,
+    "abrio_frac": 0.643,
     "nivel": "ok",
-    "motivo": "BSS +0.79 y acierto 0.92 contra 0.69"
+    "motivo": "BSS +0.83 y acierto 0.93 contra 0.64"
    },
    "dm1": {
     "desde": "2026-12-06",
     "hasta": "2026-12-19",
-    "noches": 13,
+    "noches": 14,
     "aciertos": 9,
     "falsas_alarmas": 1,
     "sorpresas": 0,
-    "cierres_bien": 3,
-    "acierto": 0.923,
-    "acierto_climatologia": 0.692,
-    "brier": 0.076,
-    "brier_climatologia": 0.227,
-    "bss": 0.666,
+    "cierres_bien": 4,
+    "acierto": 0.929,
+    "acierto_climatologia": 0.643,
+    "brier": 0.07,
+    "brier_climatologia": 0.257,
+    "bss": 0.727,
     "bss_ic90": [
-     0.306,
-     0.951
+     0.425,
+     0.964
     ],
     "climatologia_p": 0.81,
     "climatologia_fuente": "noches anteriores a la ventana (n=84)",
-    "p_media": 0.744,
-    "abrio_frac": 0.692,
+    "p_media": 0.691,
+    "abrio_frac": 0.643,
     "nivel": "ok",
-    "motivo": "BSS +0.67 y acierto 0.92 contra 0.69"
+    "motivo": "BSS +0.73 y acierto 0.93 contra 0.64"
    }
   },
   "sensores": {
    "techo": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-20T22:31:34+00:00",
+    "ultima_utc": "2026-12-20T23:01:51+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 36,
     "esperadas_dia": 36,
@@ -78,9 +78,9 @@
    },
    "cloudwatcher": {
     "nivel": "rojo",
-    "motivo": "0 lecturas el 19-12 de 34 esperadas (0%); ultima lectura hace 54.5 h (aviso > 2 h)",
+    "motivo": "0 lecturas el 19-12 de 34 esperadas (0%); ultima lectura hace 55.1 h (aviso > 2 h)",
     "ultima_utc": "2026-12-18T16:00:29+00:00",
-    "edad_h": 54.5,
+    "edad_h": 55.1,
     "lecturas_ayer": 0,
     "esperadas_dia": 34,
     "fraccion": 0.0,
@@ -97,8 +97,8 @@
    "estacion": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-20T22:30:08+00:00",
-    "edad_h": 0.0,
+    "ultima_utc": "2026-12-20T23:00:08+00:00",
+    "edad_h": 0.1,
     "lecturas_ayer": 36,
     "esperadas_dia": 36,
     "fraccion": 1.0,
@@ -115,8 +115,8 @@
    "fotometro": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-20T22:18:48+00:00",
-    "edad_h": 0.2,
+    "ultima_utc": "2026-12-20T23:01:50+00:00",
+    "edad_h": 0.0,
     "lecturas_ayer": 805,
     "esperadas_dia": 600,
     "fraccion": 1.34,
@@ -134,7 +134,7 @@
     "nivel": "ok",
     "motivo": "al dia",
     "ultima_utc": "2026-12-20T18:02:01+00:00",
-    "edad_h": 4.5,
+    "edad_h": 5.0,
     "lecturas_ayer": 4693,
     "esperadas_dia": 4800,
     "fraccion": 0.98,
@@ -159,19 +159,19 @@
   },
   "curva_techo": {
    "nivel": "ok",
-   "motivo": "la aspirante no gana por el margen: diferencia +0.006 de Brier en 14 noches (hace falta <= -0.020)",
-   "fecha_utc": "2026-12-19T23:08:19+00:00",
+   "motivo": "la aspirante no gana por el margen: diferencia +0.005 de Brier en 14 noches (hace falta <= -0.020)",
+   "fecha_utc": "2026-12-20T23:04:27+00:00",
    "decision": "se_queda",
-   "razon": "la aspirante no gana por el margen: diferencia +0.006 de Brier en 14 noches (hace falta <= -0.020)",
+   "razon": "la aspirante no gana por el margen: diferencia +0.005 de Brier en 14 noches (hace falta <= -0.020)",
    "k_noches": 14,
    "margen": 0.02,
    "noches_examinadas": 14,
    "brier_vigente": 0.044,
-   "brier_aspirante": 0.051,
-   "dif_brier": 0.006,
+   "brier_aspirante": 0.049,
+   "dif_brier": 0.005,
    "dif_brier_ic90": [
-    0.0,
-    0.014
+    -0.0,
+    0.012
    ],
    "auc_vigente": 1.0,
    "auc_aspirante": 1.0,
@@ -530,6 +530,33 @@
     "consenso": 0.25
    },
    "voto": "nublada"
+  },
+  {
+   "noche": "2026-12-19",
+   "techo_abrio": false,
+   "techo_horas": 0.0,
+   "techo_fuente": "lecturas",
+   "techo_horas_oscuras": 0.0,
+   "d0": {
+    "p_abrir": 0.0,
+    "abierto": false,
+    "resultado": "cierre_bien",
+    "brier": 0.0,
+    "error_horas": 0.0
+   },
+   "dm1": {
+    "p_abrir": 0.0,
+    "abierto": false,
+    "resultado": "cierre_bien",
+    "brier": 0.0
+   },
+   "despejado": {
+    "fotometro": 0.55,
+    "cloudwatcher": null,
+    "allsky": 0.5,
+    "consenso": 0.5
+   },
+   "voto": "despejada"
   }
  ]
 }
