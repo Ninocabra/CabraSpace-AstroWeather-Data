@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-21T14:02:22+00:00",
+ "generado_utc": "2026-12-21T20:02:25+00:00",
  "sitio": {
   "nombre": "AstroCamp, Nerpio (Albacete)",
   "mpc": "I79",
@@ -38,30 +38,30 @@
    "horas": [
     {
      "t_utc": "2026-12-21T16:00:00+00:00",
-     "nubes_previstas": 98.0,
-     "p_despejado": 0.28,
-     "p_techo_abierto": 0.28,
+     "nubes_previstas": 96.0,
+     "p_despejado": 0.292,
+     "p_techo_abierto": 0.292,
      "p_cielo_despejado": null,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
      "porque": "NO abrir: rachas de 76 km/h, por encima del cierre",
-     "seeing_arcsec": 1.08,
+     "seeing_arcsec": 1.11,
      "seeing_tercil": "desfavorable",
      "aod": 0.021,
      "k_total": 0.157
     },
     {
      "t_utc": "2026-12-21T17:00:00+00:00",
-     "nubes_previstas": 98.0,
-     "p_despejado": 0.28,
-     "p_techo_abierto": 0.28,
+     "nubes_previstas": 97.0,
+     "p_despejado": 0.286,
+     "p_techo_abierto": 0.286,
      "p_cielo_despejado": null,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 85 km/h, por encima del cierre",
-     "seeing_arcsec": 1.08,
+     "porque": "NO abrir: rachas de 86 km/h, por encima del cierre",
+     "seeing_arcsec": 1.09,
      "seeing_tercil": "desfavorable",
      "aod": 0.021,
      "k_total": 0.157
@@ -73,115 +73,115 @@
      "p_techo_abierto": 0.28,
      "p_cielo_despejado": null,
      "p_utilizable": 0.0,
-     "limita": "viento",
+     "limita": "lluvia",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 84 km/h, por encima del cierre",
-     "seeing_arcsec": 1.09,
+     "porque": "NO abrir: precipitación prevista 0.1 mm; rachas de 85 km/h, por encima del cierre",
+     "seeing_arcsec": 1.14,
      "seeing_tercil": "desfavorable",
      "aod": 0.029,
      "k_total": 0.165
     },
     {
      "t_utc": "2026-12-21T19:00:00+00:00",
-     "nubes_previstas": 98.0,
-     "p_despejado": 0.28,
-     "p_techo_abierto": 0.28,
+     "nubes_previstas": 97.0,
+     "p_despejado": 0.286,
+     "p_techo_abierto": 0.286,
      "p_cielo_despejado": null,
      "p_utilizable": 0.0,
-     "limita": "viento",
+     "limita": "lluvia",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 72 km/h, por encima del cierre",
-     "seeing_arcsec": 1.15,
+     "porque": "NO abrir: precipitación prevista 0.1 mm; rachas de 82 km/h, por encima del cierre",
+     "seeing_arcsec": 1.16,
      "seeing_tercil": "desfavorable",
      "aod": 0.021,
      "k_total": 0.157
     },
     {
      "t_utc": "2026-12-21T20:00:00+00:00",
-     "nubes_previstas": 97.0,
-     "p_despejado": 0.286,
-     "p_techo_abierto": 0.286,
+     "nubes_previstas": 96.0,
+     "p_despejado": 0.292,
+     "p_techo_abierto": 0.292,
      "p_cielo_despejado": null,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 83 km/h, por encima del cierre",
-     "seeing_arcsec": 1.23,
+     "porque": "NO abrir: rachas de 77 km/h, por encima del cierre",
+     "seeing_arcsec": 1.26,
      "seeing_tercil": "desfavorable",
      "aod": 0.014,
      "k_total": 0.149
     },
     {
      "t_utc": "2026-12-21T21:00:00+00:00",
-     "nubes_previstas": 97.0,
-     "p_despejado": 0.286,
-     "p_techo_abierto": 0.286,
+     "nubes_previstas": 95.0,
+     "p_despejado": 0.299,
+     "p_techo_abierto": 0.299,
      "p_cielo_despejado": null,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 83 km/h, por encima del cierre",
-     "seeing_arcsec": 1.34,
+     "porque": "NO abrir: rachas de 85 km/h, por encima del cierre",
+     "seeing_arcsec": 1.38,
      "seeing_tercil": "desfavorable",
      "aod": 0.014,
      "k_total": 0.15
     },
     {
      "t_utc": "2026-12-21T22:00:00+00:00",
-     "nubes_previstas": 97.0,
-     "p_despejado": 0.286,
-     "p_techo_abierto": 0.286,
+     "nubes_previstas": 96.0,
+     "p_despejado": 0.292,
+     "p_techo_abierto": 0.292,
      "p_cielo_despejado": null,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 82 km/h, por encima del cierre",
-     "seeing_arcsec": 1.52,
+     "porque": "NO abrir: rachas de 84 km/h, por encima del cierre",
+     "seeing_arcsec": 1.54,
      "seeing_tercil": "desfavorable",
      "aod": 0.021,
      "k_total": 0.157
     },
     {
      "t_utc": "2026-12-21T23:00:00+00:00",
-     "nubes_previstas": 97.0,
-     "p_despejado": 0.286,
-     "p_techo_abierto": 0.286,
+     "nubes_previstas": 99.0,
+     "p_despejado": 0.273,
+     "p_techo_abierto": 0.273,
      "p_cielo_despejado": null,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 87 km/h, por encima del cierre",
-     "seeing_arcsec": 1.76,
+     "porque": "NO abrir: rachas de 90 km/h, por encima del cierre",
+     "seeing_arcsec": 1.75,
      "seeing_tercil": "desfavorable",
      "aod": 0.021,
      "k_total": 0.157
     },
     {
      "t_utc": "2026-12-22T00:00:00+00:00",
-     "nubes_previstas": 97.0,
-     "p_despejado": 0.286,
-     "p_techo_abierto": 0.286,
+     "nubes_previstas": 100.0,
+     "p_despejado": 0.267,
+     "p_techo_abierto": 0.267,
      "p_cielo_despejado": null,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 90 km/h, por encima del cierre",
-     "seeing_arcsec": 1.92,
+     "porque": "NO abrir: rachas de 91 km/h, por encima del cierre",
+     "seeing_arcsec": 1.89,
      "seeing_tercil": "desfavorable",
      "aod": 0.021,
      "k_total": 0.157
     },
     {
      "t_utc": "2026-12-22T01:00:00+00:00",
-     "nubes_previstas": 98.0,
-     "p_despejado": 0.28,
-     "p_techo_abierto": 0.28,
+     "nubes_previstas": 100.0,
+     "p_despejado": 0.267,
+     "p_techo_abierto": 0.267,
      "p_cielo_despejado": null,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 92 km/h, por encima del cierre",
-     "seeing_arcsec": 1.94,
+     "porque": "NO abrir: rachas de 89 km/h, por encima del cierre",
+     "seeing_arcsec": 1.84,
      "seeing_tercil": "desfavorable",
      "aod": 0.028,
      "k_total": 0.165
@@ -195,53 +195,53 @@
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 90 km/h, por encima del cierre",
-     "seeing_arcsec": 1.83,
+     "porque": "NO abrir: rachas de 92 km/h, por encima del cierre",
+     "seeing_arcsec": 1.79,
      "seeing_tercil": "desfavorable",
      "aod": 0.028,
      "k_total": 0.165
     },
     {
      "t_utc": "2026-12-22T03:00:00+00:00",
-     "nubes_previstas": 100.0,
-     "p_despejado": 0.267,
-     "p_techo_abierto": 0.267,
+     "nubes_previstas": 98.0,
+     "p_despejado": 0.28,
+     "p_techo_abierto": 0.28,
      "p_cielo_despejado": null,
      "p_utilizable": 0.0,
-     "limita": "viento",
+     "limita": "lluvia",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 107 km/h, por encima del cierre",
-     "seeing_arcsec": 1.81,
+     "porque": "NO abrir: precipitación prevista 0.1 mm; rachas de 108 km/h, por encima del cierre",
+     "seeing_arcsec": 1.8,
      "seeing_tercil": "desfavorable",
      "aod": 0.036,
      "k_total": 0.173
     },
     {
      "t_utc": "2026-12-22T04:00:00+00:00",
-     "nubes_previstas": 100.0,
-     "p_despejado": 0.267,
-     "p_techo_abierto": 0.267,
+     "nubes_previstas": 98.0,
+     "p_despejado": 0.28,
+     "p_techo_abierto": 0.28,
      "p_cielo_despejado": null,
      "p_utilizable": 0.0,
      "limita": "lluvia",
      "seguro_para_abrir": false,
      "porque": "NO abrir: precipitación prevista 0.1 mm; rachas de 120 km/h, por encima del cierre",
-     "seeing_arcsec": 1.78,
+     "seeing_arcsec": 1.81,
      "seeing_tercil": "desfavorable",
      "aod": 0.028,
      "k_total": 0.165
     },
     {
      "t_utc": "2026-12-22T05:00:00+00:00",
-     "nubes_previstas": 100.0,
-     "p_despejado": 0.267,
-     "p_techo_abierto": 0.267,
+     "nubes_previstas": 99.0,
+     "p_despejado": 0.273,
+     "p_techo_abierto": 0.273,
      "p_cielo_despejado": null,
      "p_utilizable": 0.0,
      "limita": "lluvia",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: precipitación prevista 0.4 mm; rachas de 118 km/h, por encima del cierre",
-     "seeing_arcsec": 1.79,
+     "porque": "NO abrir: precipitación prevista 0.3 mm; rachas de 114 km/h, por encima del cierre",
+     "seeing_arcsec": 1.81,
      "seeing_tercil": "desfavorable",
      "aod": 0.021,
      "k_total": 0.157
@@ -255,7 +255,7 @@
      "p_utilizable": 0.0,
      "limita": "lluvia",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: precipitación prevista 0.4 mm; rachas de 119 km/h, por encima del cierre",
+     "porque": "NO abrir: precipitación prevista 0.6 mm; rachas de 138 km/h, por encima del cierre",
      "seeing_arcsec": 1.64,
      "seeing_tercil": "desfavorable",
      "aod": 0.021,
@@ -270,8 +270,8 @@
      "p_utilizable": 0.0,
      "limita": "lluvia",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: precipitación prevista 0.4 mm; rachas de 129 km/h, por encima del cierre",
-     "seeing_arcsec": 1.58,
+     "porque": "NO abrir: precipitación prevista 0.1 mm; rachas de 153 km/h, por encima del cierre",
+     "seeing_arcsec": 1.65,
      "seeing_tercil": "desfavorable",
      "aod": 0.021,
      "k_total": 0.157
@@ -285,7 +285,7 @@
      "p_utilizable": 0.0,
      "limita": "lluvia",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: precipitación prevista 0.2 mm; rachas de 133 km/h, por encima del cierre",
+     "porque": "NO abrir: precipitación prevista 0.1 mm; rachas de 154 km/h, por encima del cierre",
      "seeing_arcsec": 1.65,
      "seeing_tercil": "desfavorable",
      "aod": 0.021,
@@ -299,20 +299,20 @@
     "mag_cenit_tipico_corregido": 17.33,
     "calibracion_fotometro": {
      "aplicable": true,
-     "n": 1406,
+     "n": 1407,
      "ventana_dias": 180,
      "sesgo": -0.025,
      "mediana": -0.049,
-     "sigma": 0.32,
+     "sigma": 0.319,
      "porque": "el fotometro manda: es medida y el modelo es estimacion. Se mide sobre los ultimos meses y no sobre todo el archivo porque lo que hay no es un desfase constante sino una deriva"
     },
     "seeing": {
      "tercil": "desfavorable",
      "rango_arcsec": [
-      1.2,
-      2.1
+      1.3,
+      2.3
      ],
-     "jet_ms": 58.0,
+     "jet_ms": 62.0,
      "origen": "ecmwf",
      "calibrado": false
     },
@@ -553,65 +553,65 @@
       0.0,
       0.0,
       0.0,
-      0.119,
-      0.129,
-      0.139,
-      0.148,
-      0.156,
-      0.164,
-      0.171,
-      0.178,
-      0.186,
-      0.193,
-      0.201,
-      0.207,
-      0.212,
-      0.217,
+      0.115,
+      0.125,
+      0.135,
+      0.143,
+      0.151,
+      0.159,
+      0.166,
+      0.174,
+      0.182,
+      0.19,
+      0.198,
+      0.204,
+      0.21,
+      0.216,
       0.222,
       0.227,
-      0.232,
-      0.238,
-      0.245,
-      0.252,
-      0.258,
-      0.264,
-      0.269,
-      0.278,
-      0.287,
+      0.233,
+      0.24,
+      0.248,
+      0.254,
+      0.261,
+      0.267,
+      0.273,
+      0.284,
       0.295,
-      0.303,
-      0.309,
+      0.305,
       0.315,
-      0.323,
-      0.33,
-      0.337,
-      0.343,
-      0.349,
-      0.355,
-      0.357,
+      0.324,
+      0.332,
+      0.339,
+      0.345,
+      0.351,
+      0.356,
+      0.36,
+      0.364,
+      0.365,
+      0.364,
+      0.363,
+      0.361,
       0.358,
-      0.357,
-      0.357,
       0.355,
       0.353,
-      0.352,
       0.351,
-      0.35,
-      0.349,
       0.348,
       0.346,
       0.344,
-      0.342,
+      0.341,
       0.339,
+      0.337,
       0.335,
-      0.335,
-      0.371,
-      0.437,
-      0.575,
-      0.602,
-      0.585,
-      0.524,
-      0.146,
+      0.331,
+      0.332,
+      0.368,
+      0.434,
+      0.57,
+      0.598,
+      0.582,
+      0.519,
+      0.141,
       0.0,
       0.0,
       0.0,
@@ -9890,7 +9890,7 @@
      "horas_sobre_minimo": 5.8,
      "altura_maxima": 40.1,
      "separacion_luna": 53.4,
-     "mejor_hora": "2026-12-21T18:27+00:00",
+     "mejor_hora": "2026-12-21T18:37+00:00",
      "veredicto": "poco rentable",
      "porque": "1.2 h equivalentes si despeja",
      "alt": [
@@ -10062,29 +10062,29 @@
       0.0,
       0.0,
       0.0,
-      0.299,
-      0.394,
-      0.398,
-      0.397,
-      0.392,
-      0.386,
-      0.376,
-      0.365,
-      0.351,
-      0.335,
-      0.318,
-      0.3,
-      0.282,
-      0.264,
-      0.245,
-      0.227,
-      0.209,
-      0.191,
-      0.175,
-      0.16,
-      0.145,
-      0.131,
-      0.118,
+      0.289,
+      0.382,
+      0.388,
+      0.389,
+      0.388,
+      0.383,
+      0.374,
+      0.361,
+      0.346,
+      0.33,
+      0.312,
+      0.293,
+      0.275,
+      0.257,
+      0.238,
+      0.22,
+      0.202,
+      0.185,
+      0.17,
+      0.155,
+      0.142,
+      0.128,
+      0.116,
       0.0,
       0.0,
       0.0,
@@ -13420,7 +13420,7 @@
      "horas_sobre_minimo": 10.0,
      "altura_maxima": 73.8,
      "separacion_luna": 19.7,
-     "mejor_hora": "2026-12-21T21:57+00:00",
+     "mejor_hora": "2026-12-21T22:07+00:00",
      "veredicto": "poco rentable",
      "porque": "0.9 h equivalentes si despeja",
      "alt": [
@@ -13596,62 +13596,62 @@
       0.0,
       0.0,
       0.0,
-      0.004,
+      0.003,
       0.01,
       0.02,
       0.032,
-      0.046,
-      0.059,
-      0.071,
-      0.082,
-      0.09,
-      0.097,
-      0.103,
+      0.045,
+      0.058,
+      0.07,
+      0.08,
+      0.088,
+      0.095,
+      0.1,
+      0.104,
       0.107,
+      0.109,
       0.11,
-      0.112,
+      0.111,
+      0.113,
       0.114,
       0.115,
       0.115,
       0.116,
-      0.117,
-      0.117,
-      0.117,
-      0.116,
-      0.116,
+      0.115,
+      0.115,
+      0.115,
       0.115,
       0.114,
-      0.113,
-      0.113,
+      0.114,
+      0.114,
       0.113,
       0.112,
       0.111,
       0.11,
+      0.11,
+      0.11,
+      0.11,
+      0.109,
       0.108,
-      0.108,
-      0.107,
       0.106,
-      0.104,
+      0.105,
       0.103,
-      0.101,
+      0.102,
       0.1,
-      0.099,
-      0.098,
-      0.096,
-      0.094,
-      0.093,
-      0.09,
-      0.086,
-      0.083,
-      0.079,
+      0.097,
+      0.095,
+      0.092,
+      0.088,
+      0.084,
+      0.08,
       0.075,
-      0.069,
+      0.07,
       0.065,
       0.06,
-      0.056,
-      0.051,
+      0.055,
+      0.05,
       0.046,
-      0.042,
+      0.041,
       0.037,
       0.033,
       0.029,
@@ -14009,12 +14009,12 @@
       0.002,
       0.015,
       0.043,
-      0.133,
-      0.185,
-      0.244,
-      0.32,
-      0.438,
-      0.528,
+      0.132,
+      0.184,
+      0.242,
+      0.318,
+      0.436,
+      0.524,
       0.0,
       0.0,
       0.0,
@@ -14362,12 +14362,12 @@
       0.001,
       0.012,
       0.039,
-      0.129,
-      0.182,
-      0.242,
-      0.318,
-      0.438,
-      0.533,
+      0.128,
+      0.181,
+      0.24,
+      0.316,
+      0.436,
+      0.528,
       0.0,
       0.0,
       0.0,
@@ -15385,12 +15385,12 @@
       "NGC4369",
       "NGC 4369"
      ],
-     "horas_si_despeja": 0.6,
+     "horas_si_despeja": 0.5,
      "horas_esperadas": 0.0,
      "altura_maxima": 88.0,
      "separacion_luna": 97.0,
      "veredicto": "poco rentable",
-     "porque": "0.6 h equivalentes si despeja"
+     "porque": "0.5 h equivalentes si despeja"
     },
     {
      "nombre": "NGC 4449",
@@ -15402,12 +15402,12 @@
       "NGC4449",
       "NGC 4449"
      ],
-     "horas_si_despeja": 0.6,
+     "horas_si_despeja": 0.5,
      "horas_esperadas": 0.0,
      "altura_maxima": 84.0,
      "separacion_luna": 94.0,
      "veredicto": "poco rentable",
-     "porque": "0.6 h equivalentes si despeja"
+     "porque": "0.5 h equivalentes si despeja"
     },
     {
      "nombre": "NGC 4100",
@@ -15419,12 +15419,12 @@
       "NGC4100",
       "NGC 4100"
      ],
-     "horas_si_despeja": 0.6,
+     "horas_si_despeja": 0.5,
      "horas_esperadas": 0.0,
      "altura_maxima": 79.0,
      "separacion_luna": 88.0,
      "veredicto": "poco rentable",
-     "porque": "0.6 h equivalentes si despeja"
+     "porque": "0.5 h equivalentes si despeja"
     },
     {
      "nombre": "NGC 4490",
@@ -15436,12 +15436,12 @@
       "NGC4490",
       "NGC 4490"
      ],
-     "horas_si_despeja": 0.6,
+     "horas_si_despeja": 0.5,
      "horas_esperadas": 0.0,
      "altura_maxima": 87.0,
      "separacion_luna": 96.0,
      "veredicto": "poco rentable",
-     "porque": "0.6 h equivalentes si despeja"
+     "porque": "0.5 h equivalentes si despeja"
     },
     {
      "nombre": "NGC 4062",
@@ -15492,24 +15492,6 @@
      "horas_esperadas": 0.0,
      "altura_maxima": 86.0,
      "separacion_luna": 98.0,
-     "veredicto": "poco rentable",
-     "porque": "0.5 h equivalentes si despeja"
-    },
-    {
-     "nombre": "NGC 7293 (Helix)",
-     "tipo": "planetary",
-     "clase": "narrowband",
-     "ra": 337.4106,
-     "dec": -20.8372,
-     "alias": [
-      "Helix Nebula",
-      "Ojo de Dios",
-      "Caldwell 63"
-     ],
-     "horas_si_despeja": 0.5,
-     "horas_esperadas": 0.0,
-     "altura_maxima": 31.0,
-     "separacion_luna": 86.0,
      "veredicto": "poco rentable",
      "porque": "0.5 h equivalentes si despeja"
     },
@@ -15687,6 +15669,24 @@
      "porque": "0.5 h equivalentes si despeja"
     },
     {
+     "nombre": "NGC 7293 (Helix)",
+     "tipo": "planetary",
+     "clase": "narrowband",
+     "ra": 337.4106,
+     "dec": -20.8372,
+     "alias": [
+      "Helix Nebula",
+      "Ojo de Dios",
+      "Caldwell 63"
+     ],
+     "horas_si_despeja": 0.5,
+     "horas_esperadas": 0.0,
+     "altura_maxima": 31.0,
+     "separacion_luna": 86.0,
+     "veredicto": "poco rentable",
+     "porque": "0.5 h equivalentes si despeja"
+    },
+    {
      "nombre": "NGC 4274",
      "tipo": "galaxia",
      "clase": "normal",
@@ -15771,23 +15771,6 @@
      "separacion_luna": 104.0,
      "veredicto": "poco rentable",
      "porque": "0.5 h equivalentes si despeja"
-    },
-    {
-     "nombre": "M97 (Lechuza)",
-     "tipo": "planetary",
-     "clase": "compacto_resolucion",
-     "ra": 168.6988,
-     "dec": 55.019,
-     "alias": [
-      "Owl Nebula",
-      "NGC 3587"
-     ],
-     "horas_si_despeja": 0.5,
-     "horas_esperadas": 0.0,
-     "altura_maxima": 73.0,
-     "separacion_luna": 78.0,
-     "veredicto": "poco rentable",
-     "porque": "seeing desfavorable: los detalles finos se pierden"
     },
     {
      "nombre": "NGC 3756",
@@ -15907,6 +15890,23 @@
      "separacion_luna": 81.0,
      "veredicto": "poco rentable",
      "porque": "0.5 h equivalentes si despeja"
+    },
+    {
+     "nombre": "M97 (Lechuza)",
+     "tipo": "planetary",
+     "clase": "compacto_resolucion",
+     "ra": 168.6988,
+     "dec": 55.019,
+     "alias": [
+      "Owl Nebula",
+      "NGC 3587"
+     ],
+     "horas_si_despeja": 0.5,
+     "horas_esperadas": 0.0,
+     "altura_maxima": 73.0,
+     "separacion_luna": 78.0,
+     "veredicto": "poco rentable",
+     "porque": "seeing desfavorable: los detalles finos se pierden"
     },
     {
      "nombre": "NGC 3808B",
@@ -16636,12 +16636,12 @@
       "NGC3377",
       "NGC 3377"
      ],
-     "horas_si_despeja": 0.5,
+     "horas_si_despeja": 0.4,
      "horas_esperadas": 0.0,
      "altura_maxima": 66.0,
      "separacion_luna": 92.0,
      "veredicto": "poco rentable",
-     "porque": "0.5 h equivalentes si despeja"
+     "porque": "0.4 h equivalentes si despeja"
     },
     {
      "nombre": "NGC 3610",
@@ -16653,12 +16653,12 @@
       "NGC3610",
       "NGC 3610"
      ],
-     "horas_si_despeja": 0.5,
+     "horas_si_despeja": 0.4,
      "horas_esperadas": 0.0,
      "altura_maxima": 70.0,
      "separacion_luna": 77.0,
      "veredicto": "poco rentable",
-     "porque": "0.5 h equivalentes si despeja"
+     "porque": "0.4 h equivalentes si despeja"
     },
     {
      "nombre": "NGC 4237",
@@ -16670,12 +16670,12 @@
       "NGC4237",
       "NGC 4237"
      ],
-     "horas_si_despeja": 0.5,
+     "horas_si_despeja": 0.4,
      "horas_esperadas": 0.0,
      "altura_maxima": 67.0,
      "separacion_luna": 110.0,
      "veredicto": "poco rentable",
-     "porque": "0.5 h equivalentes si despeja"
+     "porque": "0.4 h equivalentes si despeja"
     },
     {
      "nombre": "M100 / NGC 4321",
@@ -16690,12 +16690,12 @@
       "Messier 100",
       "NGC 4321"
      ],
-     "horas_si_despeja": 0.5,
+     "horas_si_despeja": 0.4,
      "horas_esperadas": 0.0,
      "altura_maxima": 67.0,
      "separacion_luna": 111.0,
      "veredicto": "poco rentable",
-     "porque": "0.5 h equivalentes si despeja"
+     "porque": "0.4 h equivalentes si despeja"
     },
     {
      "nombre": "NGC 5585",
@@ -16707,12 +16707,12 @@
       "NGC5585",
       "NGC 5585"
      ],
-     "horas_si_despeja": 0.5,
+     "horas_si_despeja": 0.4,
      "horas_esperadas": 0.0,
      "altura_maxima": 72.0,
      "separacion_luna": 95.0,
      "veredicto": "poco rentable",
-     "porque": "0.5 h equivalentes si despeja"
+     "porque": "0.4 h equivalentes si despeja"
     },
     {
      "nombre": "NGC 3338",
@@ -18557,23 +18557,6 @@
      "porque": "0.4 h equivalentes si despeja"
     },
     {
-     "nombre": "NGC 5485",
-     "tipo": "galaxia",
-     "clase": "bajo_contraste",
-     "ra": 211.7973,
-     "dec": 55.0017,
-     "alias": [
-      "NGC5485",
-      "NGC 5485"
-     ],
-     "horas_si_despeja": 0.4,
-     "horas_esperadas": 0.0,
-     "altura_maxima": 73.0,
-     "separacion_luna": 96.0,
-     "veredicto": "poco rentable",
-     "porque": "0.4 h equivalentes si despeja"
-    },
-    {
      "nombre": "NGC 5322",
      "tipo": "galaxia",
      "clase": "bajo_contraste",
@@ -18587,6 +18570,23 @@
      "horas_esperadas": 0.0,
      "altura_maxima": 68.0,
      "separacion_luna": 90.0,
+     "veredicto": "poco rentable",
+     "porque": "0.4 h equivalentes si despeja"
+    },
+    {
+     "nombre": "NGC 5485",
+     "tipo": "galaxia",
+     "clase": "bajo_contraste",
+     "ra": 211.7973,
+     "dec": 55.0017,
+     "alias": [
+      "NGC5485",
+      "NGC 5485"
+     ],
+     "horas_si_despeja": 0.4,
+     "horas_esperadas": 0.0,
+     "altura_maxima": 73.0,
+     "separacion_luna": 96.0,
      "veredicto": "poco rentable",
      "porque": "0.4 h equivalentes si despeja"
     },
@@ -18821,12 +18821,12 @@
       "NGC5660",
       "NGC 5660"
      ],
-     "horas_si_despeja": 0.4,
+     "horas_si_despeja": 0.3,
      "horas_esperadas": 0.0,
      "altura_maxima": 78.0,
      "separacion_luna": 102.0,
      "veredicto": "poco rentable",
-     "porque": "0.4 h equivalentes si despeja"
+     "porque": "0.3 h equivalentes si despeja"
     },
     {
      "nombre": "NGC 3596",
@@ -18838,12 +18838,12 @@
       "NGC3596",
       "NGC 3596"
      ],
-     "horas_si_despeja": 0.4,
+     "horas_si_despeja": 0.3,
      "horas_esperadas": 0.0,
      "altura_maxima": 66.0,
      "separacion_luna": 98.0,
      "veredicto": "poco rentable",
-     "porque": "0.4 h equivalentes si despeja"
+     "porque": "0.3 h equivalentes si despeja"
     },
     {
      "nombre": "NGC 4457",
@@ -18855,12 +18855,12 @@
       "NGC4457",
       "NGC 4457"
      ],
-     "horas_si_despeja": 0.4,
+     "horas_si_despeja": 0.3,
      "horas_esperadas": 0.0,
      "altura_maxima": 55.0,
      "separacion_luna": 119.0,
      "veredicto": "poco rentable",
-     "porque": "0.4 h equivalentes si despeja"
+     "porque": "0.3 h equivalentes si despeja"
     },
     {
      "nombre": "NGC 3189",
@@ -18872,12 +18872,12 @@
       "NGC3189",
       "NGC 3189"
      ],
-     "horas_si_despeja": 0.4,
+     "horas_si_despeja": 0.3,
      "horas_esperadas": 0.0,
      "altura_maxima": 74.0,
      "separacion_luna": 83.0,
      "veredicto": "poco rentable",
-     "porque": "0.4 h equivalentes si despeja"
+     "porque": "0.3 h equivalentes si despeja"
     },
     {
      "nombre": "NGC 4589",
@@ -19364,23 +19364,6 @@
      "porque": "0.3 h equivalentes si despeja"
     },
     {
-     "nombre": "NGC 4291",
-     "tipo": "galaxia",
-     "clase": "normal",
-     "ra": 185.0758,
-     "dec": 75.3708,
-     "alias": [
-      "NGC4291",
-      "NGC 4291"
-     ],
-     "horas_si_despeja": 0.3,
-     "horas_esperadas": 0.0,
-     "altura_maxima": 53.0,
-     "separacion_luna": 73.0,
-     "veredicto": "poco rentable",
-     "porque": "0.3 h equivalentes si despeja"
-    },
-    {
      "nombre": "NGC 3412",
      "tipo": "galaxia",
      "clase": "bajo_contraste",
@@ -19394,6 +19377,23 @@
      "horas_esperadas": 0.0,
      "altura_maxima": 65.0,
      "separacion_luna": 93.0,
+     "veredicto": "poco rentable",
+     "porque": "0.3 h equivalentes si despeja"
+    },
+    {
+     "nombre": "NGC 4291",
+     "tipo": "galaxia",
+     "clase": "normal",
+     "ra": 185.0758,
+     "dec": 75.3708,
+     "alias": [
+      "NGC4291",
+      "NGC 4291"
+     ],
+     "horas_si_despeja": 0.3,
+     "horas_esperadas": 0.0,
+     "altura_maxima": 53.0,
+     "separacion_luna": 73.0,
      "veredicto": "poco rentable",
      "porque": "0.3 h equivalentes si despeja"
     },
@@ -19820,23 +19820,6 @@
      "porque": "0.3 h equivalentes si despeja"
     },
     {
-     "nombre": "NGC 4452",
-     "tipo": "galaxia",
-     "clase": "bajo_contraste",
-     "ra": 187.1805,
-     "dec": 11.755,
-     "alias": [
-      "NGC4452",
-      "NGC 4452"
-     ],
-     "horas_si_despeja": 0.3,
-     "horas_esperadas": 0.0,
-     "altura_maxima": 63.0,
-     "separacion_luna": 115.0,
-     "veredicto": "poco rentable",
-     "porque": "0.3 h equivalentes si despeja"
-    },
-    {
      "nombre": "NGC 5879",
      "tipo": "galaxia",
      "clase": "bajo_contraste",
@@ -19850,6 +19833,23 @@
      "horas_esperadas": 0.0,
      "altura_maxima": 69.0,
      "separacion_luna": 97.0,
+     "veredicto": "poco rentable",
+     "porque": "0.3 h equivalentes si despeja"
+    },
+    {
+     "nombre": "NGC 4452",
+     "tipo": "galaxia",
+     "clase": "bajo_contraste",
+     "ra": 187.1805,
+     "dec": 11.755,
+     "alias": [
+      "NGC4452",
+      "NGC 4452"
+     ],
+     "horas_si_despeja": 0.3,
+     "horas_esperadas": 0.0,
+     "altura_maxima": 63.0,
+     "separacion_luna": 115.0,
      "veredicto": "poco rentable",
      "porque": "0.3 h equivalentes si despeja"
     },
@@ -20353,23 +20353,6 @@
      "porque": "poca altura o cielo demasiado brillante para rendir"
     },
     {
-     "nombre": "NGC 4754",
-     "tipo": "galaxia",
-     "clase": "bajo_contraste",
-     "ra": 193.0729,
-     "dec": 11.3139,
-     "alias": [
-      "NGC4754",
-      "NGC 4754"
-     ],
-     "horas_si_despeja": 0.3,
-     "horas_esperadas": 0.0,
-     "altura_maxima": 63.0,
-     "separacion_luna": 120.0,
-     "veredicto": "poco rentable",
-     "porque": "poca altura o cielo demasiado brillante para rendir"
-    },
-    {
      "nombre": "NGC 4904",
      "tipo": "galaxia",
      "clase": "normal",
@@ -20383,6 +20366,23 @@
      "horas_esperadas": 0.0,
      "altura_maxima": 52.0,
      "separacion_luna": 128.0,
+     "veredicto": "poco rentable",
+     "porque": "poca altura o cielo demasiado brillante para rendir"
+    },
+    {
+     "nombre": "NGC 4754",
+     "tipo": "galaxia",
+     "clase": "bajo_contraste",
+     "ra": 193.0729,
+     "dec": 11.3139,
+     "alias": [
+      "NGC4754",
+      "NGC 4754"
+     ],
+     "horas_si_despeja": 0.3,
+     "horas_esperadas": 0.0,
+     "altura_maxima": 63.0,
+     "separacion_luna": 120.0,
      "veredicto": "poco rentable",
      "porque": "poca altura o cielo demasiado brillante para rendir"
     },
@@ -21221,27 +21221,10 @@
       "NGC6412",
       "NGC 6412"
      ],
-     "horas_si_despeja": 0.3,
+     "horas_si_despeja": 0.2,
      "horas_esperadas": 0.0,
      "altura_maxima": 47.0,
      "separacion_luna": 78.0,
-     "veredicto": "poco rentable",
-     "porque": "poca altura o cielo demasiado brillante para rendir"
-    },
-    {
-     "nombre": "NGC 4496A",
-     "tipo": "galaxia",
-     "clase": "bajo_contraste",
-     "ra": 187.9134,
-     "dec": 3.9395,
-     "alias": [
-      "NGC4496A",
-      "NGC 4496A"
-     ],
-     "horas_si_despeja": 0.3,
-     "horas_esperadas": 0.0,
-     "altura_maxima": 56.0,
-     "separacion_luna": 120.0,
      "veredicto": "poco rentable",
      "porque": "poca altura o cielo demasiado brillante para rendir"
     },
@@ -21255,10 +21238,27 @@
       "NGC4775",
       "NGC 4775"
      ],
-     "horas_si_despeja": 0.3,
+     "horas_si_despeja": 0.2,
      "horas_esperadas": 0.0,
      "altura_maxima": 45.0,
      "separacion_luna": 130.0,
+     "veredicto": "poco rentable",
+     "porque": "poca altura o cielo demasiado brillante para rendir"
+    },
+    {
+     "nombre": "NGC 4496A",
+     "tipo": "galaxia",
+     "clase": "bajo_contraste",
+     "ra": 187.9134,
+     "dec": 3.9395,
+     "alias": [
+      "NGC4496A",
+      "NGC 4496A"
+     ],
+     "horas_si_despeja": 0.2,
+     "horas_esperadas": 0.0,
+     "altura_maxima": 56.0,
+     "separacion_luna": 120.0,
      "veredicto": "poco rentable",
      "porque": "poca altura o cielo demasiado brillante para rendir"
     },
@@ -21273,7 +21273,7 @@
       "IC 983",
       "IC983"
      ],
-     "horas_si_despeja": 0.3,
+     "horas_si_despeja": 0.2,
      "horas_esperadas": 0.0,
      "altura_maxima": 69.0,
      "separacion_luna": 128.0,
@@ -21417,23 +21417,6 @@
      "porque": "poca altura o cielo demasiado brillante para rendir"
     },
     {
-     "nombre": "NGC 4527",
-     "tipo": "galaxia",
-     "clase": "bajo_contraste",
-     "ra": 188.5351,
-     "dec": 2.6537,
-     "alias": [
-      "NGC4527",
-      "NGC 4527"
-     ],
-     "horas_si_despeja": 0.2,
-     "horas_esperadas": 0.0,
-     "altura_maxima": 54.0,
-     "separacion_luna": 121.0,
-     "veredicto": "poco rentable",
-     "porque": "poca altura o cielo demasiado brillante para rendir"
-    },
-    {
      "nombre": "NGC 6411",
      "tipo": "galaxia",
      "clase": "normal",
@@ -21447,6 +21430,23 @@
      "horas_esperadas": 0.0,
      "altura_maxima": 51.0,
      "separacion_luna": 91.0,
+     "veredicto": "poco rentable",
+     "porque": "poca altura o cielo demasiado brillante para rendir"
+    },
+    {
+     "nombre": "NGC 4527",
+     "tipo": "galaxia",
+     "clase": "bajo_contraste",
+     "ra": 188.5351,
+     "dec": 2.6537,
+     "alias": [
+      "NGC4527",
+      "NGC 4527"
+     ],
+     "horas_si_despeja": 0.2,
+     "horas_esperadas": 0.0,
+     "altura_maxima": 54.0,
+     "separacion_luna": 121.0,
      "veredicto": "poco rentable",
      "porque": "poca altura o cielo demasiado brillante para rendir"
     },
@@ -21881,23 +21881,6 @@
      "porque": "poca altura o cielo demasiado brillante para rendir"
     },
     {
-     "nombre": "IC 3568",
-     "tipo": "nebulosa planetaria",
-     "clase": "compacto_resolucion",
-     "ra": 188.2783,
-     "dec": 82.5639,
-     "alias": [
-      "IC3568",
-      "IC 3568"
-     ],
-     "horas_si_despeja": 0.2,
-     "horas_esperadas": 0.0,
-     "altura_maxima": 46.0,
-     "separacion_luna": 69.0,
-     "veredicto": "poco rentable",
-     "porque": "seeing desfavorable: los detalles finos se pierden"
-    },
-    {
      "nombre": "M13",
      "tipo": "cluster",
      "clase": "normal",
@@ -21965,6 +21948,23 @@
      "separacion_luna": 97.0,
      "veredicto": "poco rentable",
      "porque": "poca altura o cielo demasiado brillante para rendir"
+    },
+    {
+     "nombre": "IC 3568",
+     "tipo": "nebulosa planetaria",
+     "clase": "compacto_resolucion",
+     "ra": 188.2783,
+     "dec": 82.5639,
+     "alias": [
+      "IC3568",
+      "IC 3568"
+     ],
+     "horas_si_despeja": 0.2,
+     "horas_esperadas": 0.0,
+     "altura_maxima": 46.0,
+     "separacion_luna": 69.0,
+     "veredicto": "poco rentable",
+     "porque": "seeing desfavorable: los detalles finos se pierden"
     },
     {
      "nombre": "NGC 2889",
@@ -22245,23 +22245,6 @@
      "porque": "poca altura o cielo demasiado brillante para rendir"
     },
     {
-     "nombre": "NGC 2693",
-     "tipo": "galaxia",
-     "clase": "bajo_contraste",
-     "ra": 134.247,
-     "dec": 51.3474,
-     "alias": [
-      "NGC2693",
-      "NGC 2693"
-     ],
-     "horas_si_despeja": 0.2,
-     "horas_esperadas": 0.0,
-     "altura_maxima": 77.0,
-     "separacion_luna": 59.0,
-     "veredicto": "poco rentable",
-     "porque": "poca altura o cielo demasiado brillante para rendir"
-    },
-    {
      "nombre": "NGC 5775",
      "tipo": "galaxia",
      "clase": "normal",
@@ -22275,6 +22258,23 @@
      "horas_esperadas": 0.0,
      "altura_maxima": 54.0,
      "separacion_luna": 146.0,
+     "veredicto": "poco rentable",
+     "porque": "poca altura o cielo demasiado brillante para rendir"
+    },
+    {
+     "nombre": "NGC 2693",
+     "tipo": "galaxia",
+     "clase": "bajo_contraste",
+     "ra": 134.247,
+     "dec": 51.3474,
+     "alias": [
+      "NGC2693",
+      "NGC 2693"
+     ],
+     "horas_si_despeja": 0.2,
+     "horas_esperadas": 0.0,
+     "altura_maxima": 77.0,
+     "separacion_luna": 59.0,
      "veredicto": "poco rentable",
      "porque": "poca altura o cielo demasiado brillante para rendir"
     },
@@ -22470,23 +22470,6 @@
      "porque": "poca altura o cielo demasiado brillante para rendir"
     },
     {
-     "nombre": "NGC 2654",
-     "tipo": "galaxia",
-     "clase": "bajo_contraste",
-     "ra": 132.2995,
-     "dec": 60.2211,
-     "alias": [
-      "NGC2654",
-      "NGC 2654"
-     ],
-     "horas_si_despeja": 0.2,
-     "horas_esperadas": 0.0,
-     "altura_maxima": 68.0,
-     "separacion_luna": 58.0,
-     "veredicto": "poco rentable",
-     "porque": "poca altura o cielo demasiado brillante para rendir"
-    },
-    {
      "nombre": "NGC 5713",
      "tipo": "galaxia",
      "clase": "normal",
@@ -22500,6 +22483,23 @@
      "horas_esperadas": 0.0,
      "altura_maxima": 51.0,
      "separacion_luna": 147.0,
+     "veredicto": "poco rentable",
+     "porque": "poca altura o cielo demasiado brillante para rendir"
+    },
+    {
+     "nombre": "NGC 2654",
+     "tipo": "galaxia",
+     "clase": "bajo_contraste",
+     "ra": 132.2995,
+     "dec": 60.2211,
+     "alias": [
+      "NGC2654",
+      "NGC 2654"
+     ],
+     "horas_si_despeja": 0.2,
+     "horas_esperadas": 0.0,
+     "altura_maxima": 68.0,
+     "separacion_luna": 58.0,
      "veredicto": "poco rentable",
      "porque": "poca altura o cielo demasiado brillante para rendir"
     },
@@ -22724,23 +22724,6 @@
      "porque": "poca altura o cielo demasiado brillante para rendir"
     },
     {
-     "nombre": "NGC 2549",
-     "tipo": "galaxia",
-     "clase": "bajo_contraste",
-     "ra": 124.7431,
-     "dec": 57.8031,
-     "alias": [
-      "NGC2549",
-      "NGC 2549"
-     ],
-     "horas_si_despeja": 0.2,
-     "horas_esperadas": 0.0,
-     "altura_maxima": 70.0,
-     "separacion_luna": 54.0,
-     "veredicto": "poco rentable",
-     "porque": "poca altura o cielo demasiado brillante para rendir"
-    },
-    {
      "nombre": "NGC 2500",
      "tipo": "galaxia",
      "clase": "normal",
@@ -22754,6 +22737,23 @@
      "horas_esperadas": 0.0,
      "altura_maxima": 77.0,
      "separacion_luna": 51.0,
+     "veredicto": "poco rentable",
+     "porque": "poca altura o cielo demasiado brillante para rendir"
+    },
+    {
+     "nombre": "NGC 2549",
+     "tipo": "galaxia",
+     "clase": "bajo_contraste",
+     "ra": 124.7431,
+     "dec": 57.8031,
+     "alias": [
+      "NGC2549",
+      "NGC 2549"
+     ],
+     "horas_si_despeja": 0.2,
+     "horas_esperadas": 0.0,
+     "altura_maxima": 70.0,
+     "separacion_luna": 54.0,
      "veredicto": "poco rentable",
      "porque": "poca altura o cielo demasiado brillante para rendir"
     },
@@ -22928,6 +22928,23 @@
      "porque": "poca altura o cielo demasiado brillante para rendir"
     },
     {
+     "nombre": "NGC 5792",
+     "tipo": "galaxia",
+     "clase": "normal",
+     "ra": 224.5946,
+     "dec": -1.0911,
+     "alias": [
+      "NGC5792",
+      "NGC 5792"
+     ],
+     "horas_si_despeja": 0.2,
+     "horas_esperadas": 0.0,
+     "altura_maxima": 49.0,
+     "separacion_luna": 150.0,
+     "veredicto": "poco rentable",
+     "porque": "poca altura o cielo demasiado brillante para rendir"
+    },
+    {
      "nombre": "NGC 6543 (Cat's Eye Nebula)",
      "tipo": "nebulosa planetaria",
      "clase": "compacto_resolucion",
@@ -22944,23 +22961,6 @@
      "separacion_luna": 85.0,
      "veredicto": "poco rentable",
      "porque": "seeing desfavorable: los detalles finos se pierden"
-    },
-    {
-     "nombre": "NGC 5792",
-     "tipo": "galaxia",
-     "clase": "normal",
-     "ra": 224.5946,
-     "dec": -1.0911,
-     "alias": [
-      "NGC5792",
-      "NGC 5792"
-     ],
-     "horas_si_despeja": 0.2,
-     "horas_esperadas": 0.0,
-     "altura_maxima": 49.0,
-     "separacion_luna": 150.0,
-     "veredicto": "poco rentable",
-     "porque": "poca altura o cielo demasiado brillante para rendir"
     },
     {
      "nombre": "NGC 5334",
@@ -23015,23 +23015,6 @@
      "porque": "poca altura o cielo demasiado brillante para rendir"
     },
     {
-     "nombre": "NGC 1360",
-     "tipo": "nebulosa planetaria",
-     "clase": "narrowband",
-     "ra": 53.311,
-     "dec": -25.8717,
-     "alias": [
-      "NGC1360",
-      "NGC 1360"
-     ],
-     "horas_si_despeja": 0.2,
-     "horas_esperadas": 0.0,
-     "altura_maxima": 26.0,
-     "separacion_luna": 49.0,
-     "veredicto": "poco rentable",
-     "porque": "poca altura o cielo demasiado brillante para rendir"
-    },
-    {
      "nombre": "NGC 4786",
      "tipo": "galaxia",
      "clase": "bajo_contraste",
@@ -23045,6 +23028,23 @@
      "horas_esperadas": 0.0,
      "altura_maxima": 45.0,
      "separacion_luna": 130.0,
+     "veredicto": "poco rentable",
+     "porque": "poca altura o cielo demasiado brillante para rendir"
+    },
+    {
+     "nombre": "NGC 1360",
+     "tipo": "nebulosa planetaria",
+     "clase": "narrowband",
+     "ra": 53.311,
+     "dec": -25.8717,
+     "alias": [
+      "NGC1360",
+      "NGC 1360"
+     ],
+     "horas_si_despeja": 0.2,
+     "horas_esperadas": 0.0,
+     "altura_maxima": 26.0,
+     "separacion_luna": 49.0,
      "veredicto": "poco rentable",
      "porque": "poca altura o cielo demasiado brillante para rendir"
     },
@@ -23232,7 +23232,7 @@
       "NGC4958",
       "NGC 4958"
      ],
-     "horas_si_despeja": 0.2,
+     "horas_si_despeja": 0.1,
      "horas_esperadas": 0.0,
      "altura_maxima": 44.0,
      "separacion_luna": 133.0,
@@ -23462,24 +23462,6 @@
      "porque": "poca altura o cielo demasiado brillante para rendir"
     },
     {
-     "nombre": "NGC 3242 (Jupiter's Ghost Nebula)",
-     "tipo": "nebulosa planetaria",
-     "clase": "compacto_resolucion",
-     "ra": 156.192,
-     "dec": -18.6422,
-     "alias": [
-      "NGC3242",
-      "Jupiter's Ghost Nebula",
-      "NGC 3242"
-     ],
-     "horas_si_despeja": 0.1,
-     "horas_esperadas": 0.0,
-     "altura_maxima": 33.0,
-     "separacion_luna": 101.0,
-     "veredicto": "poco rentable",
-     "porque": "seeing desfavorable: los detalles finos se pierden"
-    },
-    {
      "nombre": "NGC 5750",
      "tipo": "galaxia",
      "clase": "bajo_contraste",
@@ -23512,6 +23494,24 @@
      "separacion_luna": 133.0,
      "veredicto": "poco rentable",
      "porque": "poca altura o cielo demasiado brillante para rendir"
+    },
+    {
+     "nombre": "NGC 3242 (Jupiter's Ghost Nebula)",
+     "tipo": "nebulosa planetaria",
+     "clase": "compacto_resolucion",
+     "ra": 156.192,
+     "dec": -18.6422,
+     "alias": [
+      "NGC3242",
+      "Jupiter's Ghost Nebula",
+      "NGC 3242"
+     ],
+     "horas_si_despeja": 0.1,
+     "horas_esperadas": 0.0,
+     "altura_maxima": 33.0,
+     "separacion_luna": 101.0,
+     "veredicto": "poco rentable",
+     "porque": "seeing desfavorable: los detalles finos se pierden"
     },
     {
      "nombre": "NGC 5806",
@@ -23922,6 +23922,24 @@
      "porque": "poca altura o cielo demasiado brillante para rendir"
     },
     {
+     "nombre": "IFN en M81/M82",
+     "tipo": "ifn",
+     "clase": "extremo_contraste",
+     "ra": 148.9,
+     "dec": 69.1,
+     "alias": [
+      "IFN",
+      "Integrated Flux Nebula",
+      "cirros galacticos"
+     ],
+     "horas_si_despeja": 0.1,
+     "horas_esperadas": 0.0,
+     "altura_maxima": 59.0,
+     "separacion_luna": 65.0,
+     "veredicto": "poco rentable",
+     "porque": "poca altura o cielo demasiado brillante para rendir"
+    },
+    {
      "nombre": "NGC 5018",
      "tipo": "galaxia",
      "clase": "bajo_contraste",
@@ -23969,24 +23987,6 @@
      "horas_esperadas": 0.0,
      "altura_maxima": 34.0,
      "separacion_luna": 142.0,
-     "veredicto": "poco rentable",
-     "porque": "poca altura o cielo demasiado brillante para rendir"
-    },
-    {
-     "nombre": "IFN en M81/M82",
-     "tipo": "ifn",
-     "clase": "extremo_contraste",
-     "ra": 148.9,
-     "dec": 69.1,
-     "alias": [
-      "IFN",
-      "Integrated Flux Nebula",
-      "cirros galacticos"
-     ],
-     "horas_si_despeja": 0.1,
-     "horas_esperadas": 0.0,
-     "altura_maxima": 59.0,
-     "separacion_luna": 65.0,
      "veredicto": "poco rentable",
      "porque": "poca altura o cielo demasiado brillante para rendir"
     },
@@ -24299,23 +24299,6 @@
      "porque": "poca altura o cielo demasiado brillante para rendir"
     },
     {
-     "nombre": "NGC 2395",
-     "tipo": "cumulo abierto",
-     "clase": "normal",
-     "ra": 111.8035,
-     "dec": 13.6082,
-     "alias": [
-      "NGC2395",
-      "NGC 2395"
-     ],
-     "horas_si_despeja": 0.1,
-     "horas_esperadas": 0.0,
-     "altura_maxima": 65.0,
-     "separacion_luna": 48.0,
-     "veredicto": "poco rentable",
-     "porque": "poca altura o cielo demasiado brillante para rendir"
-    },
-    {
      "nombre": "NGC 2811",
      "tipo": "galaxia",
      "clase": "normal",
@@ -24329,6 +24312,23 @@
      "horas_esperadas": 0.0,
      "altura_maxima": 35.0,
      "separacion_luna": 85.0,
+     "veredicto": "poco rentable",
+     "porque": "poca altura o cielo demasiado brillante para rendir"
+    },
+    {
+     "nombre": "NGC 2395",
+     "tipo": "cumulo abierto",
+     "clase": "normal",
+     "ra": 111.8035,
+     "dec": 13.6082,
+     "alias": [
+      "NGC2395",
+      "NGC 2395"
+     ],
+     "horas_si_despeja": 0.1,
+     "horas_esperadas": 0.0,
+     "altura_maxima": 65.0,
+     "separacion_luna": 48.0,
      "veredicto": "poco rentable",
      "porque": "poca altura o cielo demasiado brillante para rendir"
     },
@@ -24594,23 +24594,6 @@
      "porque": "el cielo no baja de 20.9 mag/arcsec2 esta noche: esta clase no cuaja"
     },
     {
-     "nombre": "NGC 6884",
-     "tipo": "nebulosa planetaria",
-     "clase": "compacto_resolucion",
-     "ra": 302.5987,
-     "dec": 46.4608,
-     "alias": [
-      "NGC6884",
-      "NGC 6884"
-     ],
-     "horas_si_despeja": 0.0,
-     "horas_esperadas": 0.0,
-     "altura_maxima": 72.0,
-     "separacion_luna": 86.0,
-     "veredicto": "poco rentable",
-     "porque": "seeing desfavorable: los detalles finos se pierden"
-    },
-    {
      "nombre": "NGC 2986",
      "tipo": "galaxia",
      "clase": "bajo_contraste",
@@ -24626,6 +24609,23 @@
      "separacion_luna": 94.0,
      "veredicto": "poco rentable",
      "porque": "el cielo no baja de 20.9 mag/arcsec2 esta noche: esta clase no cuaja"
+    },
+    {
+     "nombre": "NGC 6884",
+     "tipo": "nebulosa planetaria",
+     "clase": "compacto_resolucion",
+     "ra": 302.5987,
+     "dec": 46.4608,
+     "alias": [
+      "NGC6884",
+      "NGC 6884"
+     ],
+     "horas_si_despeja": 0.0,
+     "horas_esperadas": 0.0,
+     "altura_maxima": 72.0,
+     "separacion_luna": 86.0,
+     "veredicto": "poco rentable",
+     "porque": "seeing desfavorable: los detalles finos se pierden"
     },
     {
      "nombre": "NGC 6826 (Blinking Planetary)",
@@ -32752,10 +32752,10 @@
       "etiqueta": "Planetaria y lunar",
       "luz": "rojo",
       "resumen": "el seeing no da",
-      "detalle": "Seeing desfavorable (hasta 2.1\" en el borde pesimista de la banda). La alta resolución vive del seeing y esta noche no lo hay: baja la focal o cambia de plan. El fondo de cielo, en cambio, le da igual — la Luna no es el problema aquí. De dónde sale este número: del viento en el chorro, a 200 hPa, que es el predictor de altura que usa la literatura. Lo que NO ve es la capa de suelo, que es la que más manda y que aquí nadie mide — por eso esto va en terciles y sin calibrar.",
+      "detalle": "Seeing desfavorable (hasta 2.3\" en el borde pesimista de la banda). La alta resolución vive del seeing y esta noche no lo hay: baja la focal o cambia de plan. El fondo de cielo, en cambio, le da igual — la Luna no es el problema aquí. De dónde sale este número: del viento en el chorro, a 200 hPa, que es el predictor de altura que usa la literatura. Lo que NO ve es la capa de suelo, que es la que más manda y que aquí nadie mide — por eso esto va en terciles y sin calibrar.",
       "etiqueta_en": "Planetary & lunar",
       "resumen_en": "the seeing is not there",
-      "detalle_en": "Poor seeing (up to 2.1\" at the pessimistic edge of the band). High resolution lives on seeing and tonight there is none: drop the focal length or change plan. The sky background, on the other hand, is irrelevant — the Moon is not the problem here. Where this number comes from: the jet-stream wind at 200 hPa, the upper-level predictor the literature uses. What it does NOT see is the ground layer, which matters most and which nobody measures here — hence terciles, and uncalibrated."
+      "detalle_en": "Poor seeing (up to 2.3\" at the pessimistic edge of the band). High resolution lives on seeing and tonight there is none: drop the focal length or change plan. The sky background, on the other hand, is irrelevant — the Moon is not the problem here. Where this number comes from: the jet-stream wind at 200 hPa, the upper-level predictor the literature uses. What it does NOT see is the ground layer, which matters most and which nobody measures here — hence terciles, and uncalibrated."
      },
      {
       "clave": "fotometria",
@@ -32804,10 +32804,10 @@
       "etiqueta": "Nebulosas planetarias",
       "luz": "ambar",
       "resumen": "las pequeñas, no",
-      "detalle": "Son compactas y de alto brillo superficial: el fondo les molesta poco y el seeing mucho. Con la turbulencia de esta noche (hasta 2.1\"), las grandes sí y las pequeñas salen blandas.",
+      "detalle": "Son compactas y de alto brillo superficial: el fondo les molesta poco y el seeing mucho. Con la turbulencia de esta noche (hasta 2.3\"), las grandes sí y las pequeñas salen blandas.",
       "etiqueta_en": "Planetary nebulae",
       "resumen_en": "not the small ones",
-      "detalle_en": "They are compact and of high surface brightness: the background bothers them little and the seeing a lot. With tonight's turbulence (up to 2.1\"), the large ones yes and the small ones come out soft."
+      "detalle_en": "They are compact and of high surface brightness: the background bothers them little and the seeing a lot. With tonight's turbulence (up to 2.3\"), the large ones yes and the small ones come out soft."
      },
      {
       "clave": "cumulos",
@@ -32824,10 +32824,10 @@
       "etiqueta": "Planetas y Luna",
       "luz": "ambar",
       "resumen": "hay objetivo, falta seeing",
-      "detalle": "Arriba tienes Venus (73°), Marte (73°), Júpiter (68°), Saturno (55°) y la Luna (77°). Lo que decide aqui no es el fondo de cielo -- son objetos brillantes y les da igual -- sino la turbulencia, y esta noche llega hasta 2.1\". Baja la focal, graba videos cortos y descarta mucho.",
+      "detalle": "Arriba tienes Venus (73°), Marte (73°), Júpiter (68°), Saturno (55°) y la Luna (77°). Lo que decide aqui no es el fondo de cielo -- son objetos brillantes y les da igual -- sino la turbulencia, y esta noche llega hasta 2.3\". Baja la focal, graba videos cortos y descarta mucho.",
       "etiqueta_en": "Planets & Moon",
       "resumen_en": "target yes, seeing no",
-      "detalle_en": "Up there you have Venus (73°), Marte (73°), Júpiter (68°), Saturno (55°) and the Moon (77°). What decides here is not the sky background — these are bright objects and it does not matter to them — but turbulence, and tonight it reaches 2.1\". Drop the focal length, record short videos and discard heavily."
+      "detalle_en": "Up there you have Venus (73°), Marte (73°), Júpiter (68°), Saturno (55°) and the Moon (77°). What decides here is not the sky background — these are bright objects and it does not matter to them — but turbulence, and tonight it reaches 2.3\". Drop the focal length, record short videos and discard heavily."
      },
      {
       "clave": "ifn",
@@ -32864,21 +32864,21 @@
      {
       "clave": "rocio",
       "etiqueta": "Rocío",
-      "luz": "ambar",
-      "resumen": "2.7° de margen",
-      "detalle": "El aire está a 2.7° del punto de rocío, y este margen es OPTIMISTA: el frontal radia al cielo y está más frío que el aire, así que condensa antes. Resistencia puesta y parasol largo; cuando empaña, las tomas siguen saliendo y todas valen para nada.",
+      "luz": "rojo",
+      "resumen": "1.8° de margen",
+      "detalle": "El aire está a 1.8° del punto de rocío, y este margen es OPTIMISTA: el frontal radia al cielo y está más frío que el aire, así que condensa antes. Resistencia puesta y parasol largo; cuando empaña, las tomas siguen saliendo y todas valen para nada.",
       "etiqueta_en": "Dew",
-      "resumen_en": "2.7° of margin",
-      "detalle_en": "The air is 2.7° from the dew point, and this margin is OPTIMISTIC: the front element radiates to the sky and sits colder than the air, so it condenses sooner. Heater on and a long dew shield; once it fogs, the subs keep coming and every one of them is worthless."
+      "resumen_en": "1.8° of margin",
+      "detalle_en": "The air is 1.8° from the dew point, and this margin is OPTIMISTIC: the front element radiates to the sky and sits colder than the air, so it condenses sooner. Heater on and a long dew shield; once it fogs, the subs keep coming and every one of them is worthless."
      },
      {
       "clave": "viento",
       "etiqueta": "Viento",
-      "luz": "rojo",
-      "resumen": "32 km/h",
+      "luz": "ambar",
+      "resumen": "20 km/h",
       "detalle": "A focal larga el guiado sufre y una racha arruina la toma entera: baja el tiempo de exposición individual y cuenta con descartar más de lo normal. Aviso: la racha prevista no está calibrada contra ninguna verdad terreno y el modelo se ha medido corto en viento medio.",
       "etiqueta_en": "Wind",
-      "resumen_en": "32 km/h",
+      "resumen_en": "20 km/h",
       "detalle_en": "At long focal lengths guiding suffers and a single gust ruins the whole sub: shorten the individual exposure and expect to discard more than usual. Warning: the forecast gust is not calibrated against any ground truth, and the model has measured short on mean wind."
      },
      {
@@ -33031,13 +33031,13 @@
     {
      "t_utc": "2026-12-22T16:00:00+00:00",
      "nubes_previstas": null,
-     "p_despejado": 0.679,
+     "p_despejado": 0.658,
      "p_techo_abierto": null,
-     "p_cielo_despejado": 0.679,
+     "p_cielo_despejado": 0.658,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 107 km/h, por encima del cierre",
+     "porque": "NO abrir: rachas de 112 km/h, por encima del cierre",
      "seeing_arcsec": 1.52,
      "seeing_tercil": "desfavorable",
      "aod": 0.035,
@@ -33046,14 +33046,14 @@
     {
      "t_utc": "2026-12-22T17:00:00+00:00",
      "nubes_previstas": null,
-     "p_despejado": 0.709,
+     "p_despejado": 0.675,
      "p_techo_abierto": null,
-     "p_cielo_despejado": 0.709,
+     "p_cielo_despejado": 0.675,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 97 km/h, por encima del cierre",
-     "seeing_arcsec": 1.64,
+     "porque": "NO abrir: rachas de 99 km/h, por encima del cierre",
+     "seeing_arcsec": 1.53,
      "seeing_tercil": "desfavorable",
      "aod": 0.035,
      "k_total": 0.173
@@ -33061,14 +33061,14 @@
     {
      "t_utc": "2026-12-22T18:00:00+00:00",
      "nubes_previstas": null,
-     "p_despejado": 0.737,
+     "p_despejado": 0.717,
      "p_techo_abierto": null,
-     "p_cielo_despejado": 0.737,
+     "p_cielo_despejado": 0.717,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 80 km/h, por encima del cierre",
-     "seeing_arcsec": 1.6,
+     "porque": "NO abrir: rachas de 76 km/h, por encima del cierre",
+     "seeing_arcsec": 1.64,
      "seeing_tercil": "desfavorable",
      "aod": 0.036,
      "k_total": 0.173
@@ -33076,14 +33076,14 @@
     {
      "t_utc": "2026-12-22T19:00:00+00:00",
      "nubes_previstas": null,
-     "p_despejado": 0.794,
+     "p_despejado": 0.8,
      "p_techo_abierto": null,
-     "p_cielo_despejado": 0.794,
+     "p_cielo_despejado": 0.8,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 72 km/h, por encima del cierre",
-     "seeing_arcsec": 1.51,
+     "porque": "NO abrir: rachas de 69 km/h, por encima del cierre",
+     "seeing_arcsec": 1.53,
      "seeing_tercil": "desfavorable",
      "aod": 0.035,
      "k_total": 0.173
@@ -33091,14 +33091,14 @@
     {
      "t_utc": "2026-12-22T20:00:00+00:00",
      "nubes_previstas": null,
-     "p_despejado": 0.829,
+     "p_despejado": 0.878,
      "p_techo_abierto": null,
-     "p_cielo_despejado": 0.829,
+     "p_cielo_despejado": 0.878,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 73 km/h, por encima del cierre",
-     "seeing_arcsec": 1.52,
+     "porque": "NO abrir: rachas de 70 km/h, por encima del cierre",
+     "seeing_arcsec": 1.57,
      "seeing_tercil": "desfavorable",
      "aod": 0.028,
      "k_total": 0.165
@@ -33106,14 +33106,14 @@
     {
      "t_utc": "2026-12-22T21:00:00+00:00",
      "nubes_previstas": null,
-     "p_despejado": 0.839,
+     "p_despejado": 0.914,
      "p_techo_abierto": null,
-     "p_cielo_despejado": 0.839,
+     "p_cielo_despejado": 0.914,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 79 km/h, por encima del cierre",
-     "seeing_arcsec": 1.51,
+     "porque": "NO abrir: rachas de 72 km/h, por encima del cierre",
+     "seeing_arcsec": 1.59,
      "seeing_tercil": "desfavorable",
      "aod": 0.028,
      "k_total": 0.165
@@ -33121,14 +33121,14 @@
     {
      "t_utc": "2026-12-22T22:00:00+00:00",
      "nubes_previstas": null,
-     "p_despejado": 0.854,
+     "p_despejado": 0.923,
      "p_techo_abierto": null,
-     "p_cielo_despejado": 0.854,
+     "p_cielo_despejado": 0.923,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 78 km/h, por encima del cierre",
-     "seeing_arcsec": 1.55,
+     "porque": "NO abrir: rachas de 72 km/h, por encima del cierre",
+     "seeing_arcsec": 1.47,
      "seeing_tercil": "desfavorable",
      "aod": 0.028,
      "k_total": 0.165
@@ -33136,14 +33136,14 @@
     {
      "t_utc": "2026-12-22T23:00:00+00:00",
      "nubes_previstas": null,
-     "p_despejado": 0.869,
+     "p_despejado": 0.928,
      "p_techo_abierto": null,
-     "p_cielo_despejado": 0.869,
+     "p_cielo_despejado": 0.928,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
      "porque": "NO abrir: rachas de 78 km/h, por encima del cierre",
-     "seeing_arcsec": 1.47,
+     "seeing_arcsec": 1.5,
      "seeing_tercil": "desfavorable",
      "aod": 0.021,
      "k_total": 0.157
@@ -33151,14 +33151,14 @@
     {
      "t_utc": "2026-12-23T00:00:00+00:00",
      "nubes_previstas": null,
-     "p_despejado": 0.868,
+     "p_despejado": 0.93,
      "p_techo_abierto": null,
-     "p_cielo_despejado": 0.868,
+     "p_cielo_despejado": 0.93,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 76 km/h, por encima del cierre",
-     "seeing_arcsec": 1.51,
+     "porque": "NO abrir: rachas de 81 km/h, por encima del cierre",
+     "seeing_arcsec": 1.5,
      "seeing_tercil": "desfavorable",
      "aod": 0.021,
      "k_total": 0.157
@@ -33166,14 +33166,14 @@
     {
      "t_utc": "2026-12-23T01:00:00+00:00",
      "nubes_previstas": null,
-     "p_despejado": 0.879,
+     "p_despejado": 0.932,
      "p_techo_abierto": null,
-     "p_cielo_despejado": 0.879,
+     "p_cielo_despejado": 0.932,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
      "porque": "NO abrir: rachas de 82 km/h, por encima del cierre",
-     "seeing_arcsec": 1.48,
+     "seeing_arcsec": 1.42,
      "seeing_tercil": "desfavorable",
      "aod": 0.021,
      "k_total": 0.157
@@ -33181,13 +33181,13 @@
     {
      "t_utc": "2026-12-23T02:00:00+00:00",
      "nubes_previstas": null,
-     "p_despejado": 0.891,
+     "p_despejado": 0.928,
      "p_techo_abierto": null,
-     "p_cielo_despejado": 0.891,
+     "p_cielo_despejado": 0.928,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 90 km/h, por encima del cierre",
+     "porque": "NO abrir: rachas de 81 km/h, por encima del cierre",
      "seeing_arcsec": 1.46,
      "seeing_tercil": "desfavorable",
      "aod": 0.021,
@@ -33196,14 +33196,14 @@
     {
      "t_utc": "2026-12-23T03:00:00+00:00",
      "nubes_previstas": null,
-     "p_despejado": 0.892,
+     "p_despejado": 0.917,
      "p_techo_abierto": null,
-     "p_cielo_despejado": 0.892,
+     "p_cielo_despejado": 0.917,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 90 km/h, por encima del cierre",
-     "seeing_arcsec": 1.44,
+     "porque": "NO abrir: rachas de 82 km/h, por encima del cierre",
+     "seeing_arcsec": 1.46,
      "seeing_tercil": "desfavorable",
      "aod": 0.021,
      "k_total": 0.157
@@ -33211,14 +33211,14 @@
     {
      "t_utc": "2026-12-23T04:00:00+00:00",
      "nubes_previstas": null,
-     "p_despejado": 0.894,
+     "p_despejado": 0.905,
      "p_techo_abierto": null,
-     "p_cielo_despejado": 0.894,
+     "p_cielo_despejado": 0.905,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 94 km/h, por encima del cierre",
-     "seeing_arcsec": 1.39,
+     "porque": "NO abrir: rachas de 85 km/h, por encima del cierre",
+     "seeing_arcsec": 1.43,
      "seeing_tercil": "desfavorable",
      "aod": 0.021,
      "k_total": 0.157
@@ -33226,14 +33226,14 @@
     {
      "t_utc": "2026-12-23T05:00:00+00:00",
      "nubes_previstas": null,
-     "p_despejado": 0.899,
+     "p_despejado": 0.901,
      "p_techo_abierto": null,
-     "p_cielo_despejado": 0.899,
+     "p_cielo_despejado": 0.901,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 95 km/h, por encima del cierre",
-     "seeing_arcsec": 1.31,
+     "porque": "NO abrir: rachas de 85 km/h, por encima del cierre",
+     "seeing_arcsec": 1.36,
      "seeing_tercil": "desfavorable",
      "aod": 0.028,
      "k_total": 0.165
@@ -33241,13 +33241,13 @@
     {
      "t_utc": "2026-12-23T06:00:00+00:00",
      "nubes_previstas": null,
-     "p_despejado": 0.898,
+     "p_despejado": 0.906,
      "p_techo_abierto": null,
-     "p_cielo_despejado": 0.898,
+     "p_cielo_despejado": 0.906,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 90 km/h, por encima del cierre",
+     "porque": "NO abrir: rachas de 85 km/h, por encima del cierre",
      "seeing_arcsec": 1.21,
      "seeing_tercil": "desfavorable",
      "aod": 0.028,
@@ -33256,14 +33256,14 @@
     {
      "t_utc": "2026-12-23T07:00:00+00:00",
      "nubes_previstas": null,
-     "p_despejado": 0.9,
+     "p_despejado": 0.916,
      "p_techo_abierto": null,
-     "p_cielo_despejado": 0.9,
+     "p_cielo_despejado": 0.916,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 87 km/h, por encima del cierre",
-     "seeing_arcsec": 1.24,
+     "porque": "NO abrir: rachas de 78 km/h, por encima del cierre",
+     "seeing_arcsec": 1.18,
      "seeing_tercil": "desfavorable",
      "aod": 0.028,
      "k_total": 0.165
@@ -33271,14 +33271,14 @@
     {
      "t_utc": "2026-12-23T08:00:00+00:00",
      "nubes_previstas": null,
-     "p_despejado": 0.906,
+     "p_despejado": 0.917,
      "p_techo_abierto": null,
-     "p_cielo_despejado": 0.906,
+     "p_cielo_despejado": 0.917,
      "p_utilizable": 0.0,
      "limita": "viento",
      "seguro_para_abrir": false,
-     "porque": "NO abrir: rachas de 78 km/h, por encima del cierre",
-     "seeing_arcsec": 1.25,
+     "porque": "NO abrir: rachas de 70 km/h, por encima del cierre",
+     "seeing_arcsec": 1.23,
      "seeing_tercil": "desfavorable",
      "aod": 0.028,
      "k_total": 0.165
@@ -33291,11 +33291,11 @@
     "mag_cenit_tipico_corregido": 16.9,
     "calibracion_fotometro": {
      "aplicable": true,
-     "n": 1406,
+     "n": 1407,
      "ventana_dias": 180,
      "sesgo": -0.025,
      "mediana": -0.049,
-     "sigma": 0.32,
+     "sigma": 0.319,
      "porque": "el fotometro manda: es medida y el modelo es estimacion. Se mide sobre los ultimos meses y no sobre todo el archivo porque lo que hay no es un desfase constante sino una deriva"
     },
     "seeing": {
@@ -33667,21 +33667,21 @@
   }
  ],
  "sensores": {
-  "allsky_utc": "2026-12-21T14:04:13+00:00",
-  "leido_utc": "2026-12-21T14:04:26+00:00",
-  "medido_utc": "2026-12-21T14:03:06+00:00",
-  "antiguedad_min": 1.3,
+  "allsky_utc": "2026-12-21T20:04:09+00:00",
+  "leido_utc": "2026-12-21T20:04:27+00:00",
+  "medido_utc": "2026-12-21T20:03:06+00:00",
+  "antiguedad_min": 1.4,
   "fresco": true,
-  "temperatura": 0.4,
-  "humedad": 82.0,
-  "punto_rocio": -2.31,
-  "margen_rocio": 2.7,
+  "temperatura": 0.3,
+  "humedad": 88.0,
+  "punto_rocio": -1.45,
+  "margen_rocio": 1.8,
   "riesgo_rocio": "vigilar",
-  "viento_ms": 6.666666666666667,
-  "viento_dir": 278.0,
-  "presion": 844.0,
-  "cielo_ir": -6.85,
-  "cielo_indice": 0.6,
+  "viento_ms": 5.555555555555555,
+  "viento_dir": 273.0,
+  "presion": 844.3,
+  "cielo_ir": -1.76,
+  "cielo_indice": 0.7,
   "cielo_fresco": true,
   "cielo_despejado": false,
   "techos_abiertos": 0,
@@ -33689,8 +33689,9 @@
   "estado_seguridad": "Unsafe",
   "incompleto": null,
   "del_archivo": {},
-  "cielo_mag_medido": null,
-  "cielo_mag_medido_utc": null
+  "cielo_mag_medido": 17.38,
+  "cielo_mag_medido_utc": "2026-12-21T19:31:09+00:00",
+  "cielo_mag_instrumento": "TESS stars289"
  },
  "cupula": {
   "clouds_available": true,
@@ -33887,10 +33888,10 @@
    "source": "ecmwf",
    "tercile": "desfavorable",
    "range": [
-    1.3,
-    2.2
+    1.2,
+    2.1
    ],
-   "jet": 61.0,
+   "jet": 58.0,
    "note": "estimacion experimental sin calibrar; el tercil y la banda resumen la noche, el modelo puntua con el jet de cada hora"
   },
   "stars": [
