@@ -1,9 +1,9 @@
 {
- "generado_utc": "2026-12-23T16:31:58+00:00",
+ "generado_utc": "2026-12-23T21:32:48+00:00",
  "formato": "docs/aprendizaje_continuo.md",
  "salud": {
-  "version": 1,
-  "calculado_utc": "2026-12-23T16:31:58+00:00",
+  "version": 2,
+  "calculado_utc": "2026-12-23T21:32:48+00:00",
   "nota": {
    "nivel": "ok",
    "motivo": "BSS +0.85 y acierto 0.92 contra 0.62",
@@ -61,7 +61,7 @@
    "techo": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-23T16:31:43+00:00",
+    "ultima_utc": "2026-12-23T21:31:35+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 36,
     "esperadas_dia": 36,
@@ -79,7 +79,7 @@
    "cloudwatcher": {
     "nivel": "rojo",
     "motivo": "0 lecturas el 22-12 de 34 esperadas (0%)",
-    "ultima_utc": "2026-12-23T16:30:35+00:00",
+    "ultima_utc": "2026-12-23T21:30:35+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 0,
     "esperadas_dia": 34,
@@ -97,7 +97,7 @@
    "estacion": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-23T16:30:07+00:00",
+    "ultima_utc": "2026-12-23T21:30:06+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 36,
     "esperadas_dia": 36,
@@ -115,8 +115,8 @@
    "fotometro": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-23T06:51:51+00:00",
-    "edad_h": 9.7,
+    "ultima_utc": "2026-12-23T21:01:24+00:00",
+    "edad_h": 0.5,
     "lecturas_ayer": 792,
     "esperadas_dia": 600,
     "fraccion": 1.32,
@@ -133,8 +133,8 @@
    "allsky": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-23T15:31:50+00:00",
-    "edad_h": 1.0,
+    "ultima_utc": "2026-12-23T21:32:44+00:00",
+    "edad_h": 0.0,
     "lecturas_ayer": 4216,
     "esperadas_dia": 4800,
     "fraccion": 0.88,
@@ -146,6 +146,65 @@
      "2026-12-20": 4003,
      "2026-12-21": 5730,
      "2026-12-22": 4216
+    }
+   }
+  },
+  "fuentes": {
+   "nivel": "aviso",
+   "motivo": "5 sin novedad: polvo, aemet_horario_7067Y, aemet_horario_7072Y, aemet_horario_7066Y, aemet_diario",
+   "fuentes_miradas": 17,
+   "trabajos_mirados": 23,
+   "calladas": {
+    "polvo": {
+     "nivel": "aviso",
+     "motivo": "sin dato nuevo desde el 21-11-2026 21:00 UTC (toca cada 8 h); el trabajo falla: SensorSinDatos",
+     "de": "fuente",
+     "trabajo": "polvo",
+     "error": "SensorSinDatos",
+     "ultima_utc": "2026-11-21T21:00:00+00:00"
+    },
+    "aemet_horario_7067Y": {
+     "nivel": "aviso",
+     "motivo": "sin dato nuevo desde el 05-12-2026 10:00 UTC (toca cada 8 h)",
+     "de": "fuente",
+     "trabajo": "aemet_horario",
+     "error": null,
+     "ultima_utc": "2026-12-05T10:00:00+00:00"
+    },
+    "aemet_horario_7072Y": {
+     "nivel": "aviso",
+     "motivo": "sin dato nuevo desde el 05-12-2026 10:00 UTC (toca cada 8 h)",
+     "de": "fuente",
+     "trabajo": "aemet_horario",
+     "error": null,
+     "ultima_utc": "2026-12-05T10:00:00+00:00"
+    },
+    "aemet_horario_7066Y": {
+     "nivel": "aviso",
+     "motivo": "sin dato nuevo desde el 05-12-2026 11:00 UTC (toca cada 8 h)",
+     "de": "fuente",
+     "trabajo": "aemet_horario",
+     "error": null,
+     "ultima_utc": "2026-12-05T11:00:00+00:00"
+    },
+    "aemet_diario": {
+     "nivel": "aviso",
+     "motivo": "sin dato nuevo desde el 04-12-2026 19:01 UTC (toca cada 24 h)",
+     "de": "fuente",
+     "trabajo": "aemet",
+     "error": null,
+     "ultima_utc": "2026-12-04T19:01:53+00:00"
+    }
+   }
+  },
+  "credenciales": {
+   "nivel": "rojo",
+   "motivo": "AEMET_API_KEY caduco el 05-12-2026: hay que renovarla",
+   "claves": {
+    "AEMET_API_KEY": {
+     "nivel": "rojo",
+     "motivo": "caduco el 05-12-2026: hay que renovarla",
+     "caduca": "2026-12-05"
     }
    }
   },
@@ -176,6 +235,67 @@
    "auc_vigente": 1.0,
    "auc_aspirante": 1.0,
    "curva_vigente_ajustada": "2026-10-26T22:04:30+00:00"
+  },
+  "formulas": {
+   "publicada": "vigente",
+   "sombra": "capas",
+   "desde": null,
+   "hasta": null,
+   "por_antelacion": [
+    {
+     "dias": 0,
+     "noches": 0
+    },
+    {
+     "dias": 1,
+     "noches": 0
+    },
+    {
+     "dias": 2,
+     "noches": 0
+    },
+    {
+     "dias": 3,
+     "noches": 0
+    },
+    {
+     "dias": 4,
+     "noches": 0
+    }
+   ],
+   "examen": {
+    "nivel": "ok",
+    "motivo": "Comparación de fórmulas: todavía no hay ninguna noche puntuada el mismo día y la víspera; hacen falta 45 para poder recomendar algo.",
+    "fecha": "2026-12-23",
+    "decision": "faltan_noches",
+    "publicada": "vigente",
+    "aspirante": "capas",
+    "noches": 0,
+    "faltan": 45,
+    "desde": null,
+    "hasta": null,
+    "recomendado_desde": null,
+    "por_antelacion": [
+     {
+      "dias": 0,
+      "noches": 0,
+      "noches_con_horas": 0
+     },
+     {
+      "dias": 1,
+      "noches": 0,
+      "noches_con_horas": 0
+     }
+    ],
+    "z": 3.25,
+    "reajustes": {
+     "capas": {
+      "fecha": "2026-12-23",
+      "decision": "se_queda",
+      "razon": "la aspirante no gana por el margen: diferencia +0.0034 de Brier en 14 noches (hace falta <= -0.0060)"
+     }
+    }
+   }
   },
   "nivel": "rojo"
  },
