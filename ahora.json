@@ -1,21 +1,21 @@
 {
- "leido_utc": "2026-12-24T22:31:54+00:00",
+ "leido_utc": "2026-12-24T23:01:47+00:00",
  "sensores": {
-  "allsky_utc": "2026-12-24T22:31:40+00:00",
-  "leido_utc": "2026-12-24T22:31:54+00:00",
-  "medido_utc": "2026-12-24T22:30:09+00:00",
-  "antiguedad_min": 1.8,
+  "allsky_utc": "2026-12-24T23:01:25+00:00",
+  "leido_utc": "2026-12-24T23:01:47+00:00",
+  "medido_utc": "2026-12-24T23:00:06+00:00",
+  "antiguedad_min": 1.7,
   "fresco": true,
   "temperatura": 5.9,
-  "humedad": 38.0,
-  "punto_rocio": -7.33,
-  "margen_rocio": 13.2,
+  "humedad": 37.0,
+  "punto_rocio": -7.67,
+  "margen_rocio": 13.6,
   "riesgo_rocio": "bajo",
-  "viento_ms": 2.2222222222222223,
-  "viento_dir": 304.0,
-  "presion": 856.0,
-  "cielo_ir": -27.88,
-  "cielo_indice": 0.7,
+  "viento_ms": 2.5,
+  "viento_dir": 306.0,
+  "presion": 856.1,
+  "cielo_ir": -27.63,
+  "cielo_indice": 0.4,
   "cielo_fresco": true,
   "cielo_despejado": true,
   "techos_abiertos": 18,
@@ -23,8 +23,8 @@
   "estado_seguridad": "Safe",
   "incompleto": null,
   "del_archivo": {},
-  "cielo_mag_medido": 16.77,
-  "cielo_mag_medido_utc": "2026-12-24T22:01:24+00:00",
+  "cielo_mag_medido": 16.43,
+  "cielo_mag_medido_utc": "2026-12-24T22:31:26+00:00",
   "cielo_mag_instrumento": "TESS stars289"
  },
  "noche_en_curso": {
@@ -36,72 +36,66 @@
    "techos_abiertos": 18,
    "techos_total": 18,
    "seguridad": "Safe",
-   "leido_utc": "2026-12-24T22:31:54+00:00",
+   "leido_utc": "2026-12-24T23:01:47+00:00",
    "antiguedad_min": 0.1
   },
   "prevision_utc": "2026-12-24T17:02:20+00:00",
   "horas": [
    {
-    "t_utc": "2026-12-24T22:00:00+00:00",
-    "p_publicada": 0.864,
-    "p_corregida": 0.977,
-    "seguro_para_abrir": true
-   },
-   {
     "t_utc": "2026-12-24T23:00:00+00:00",
     "p_publicada": 0.867,
-    "p_corregida": 0.967,
+    "p_corregida": 0.974,
     "seguro_para_abrir": true
    },
    {
     "t_utc": "2026-12-25T00:00:00+00:00",
     "p_publicada": 0.864,
-    "p_corregida": 0.951,
+    "p_corregida": 0.959,
     "seguro_para_abrir": true
    },
    {
     "t_utc": "2026-12-25T01:00:00+00:00",
     "p_publicada": 0.856,
-    "p_corregida": 0.932,
+    "p_corregida": 0.94,
     "seguro_para_abrir": true
    },
    {
     "t_utc": "2026-12-25T02:00:00+00:00",
     "p_publicada": 0.84,
-    "p_corregida": 0.909,
+    "p_corregida": 0.918,
     "seguro_para_abrir": true
    },
    {
     "t_utc": "2026-12-25T03:00:00+00:00",
     "p_publicada": 0.831,
-    "p_corregida": 0.889,
+    "p_corregida": 0.897,
     "seguro_para_abrir": true
    },
    {
     "t_utc": "2026-12-25T04:00:00+00:00",
     "p_publicada": 0.827,
-    "p_corregida": 0.873,
+    "p_corregida": 0.879,
     "seguro_para_abrir": true
    },
    {
     "t_utc": "2026-12-25T05:00:00+00:00",
     "p_publicada": 0.827,
-    "p_corregida": 0.862,
+    "p_corregida": 0.868,
     "seguro_para_abrir": true
    }
   ],
   "ventana": {
-   "desde": "2026-12-24T22:31+00:00",
+   "desde": "2026-12-24T23:01+00:00",
    "hasta": "2026-12-25T05:48+00:00",
-   "p_media": 0.917
+   "p_media": 0.92
   },
-  "probabilidad_restante": 0.967,
+  "probabilidad_restante": 0.959,
   "probabilidad_restante_publicada": 0.864,
-  "horas_esperadas_restantes": 6.7,
-  "horas_esperadas_restantes_publicadas": 6.2,
-  "horas_oscuras_restantes": 7.3,
-  "texto": "Techo abierto a las 23:31. De 00:00 a 01:00, 97 % de probabilidad de que esté abierto (la previsión decía 87 %). Queda noche útil de 23:31 a 06:48.",
-  "texto_en": "Roof open at 23:31. From 00:00 to 01:00, 97% chance that it is open (the forecast said 87%). Usable night left: 23:31 to 06:48.",
+  "horas_esperadas_restantes": 6.2,
+  "horas_esperadas_restantes_publicadas": 5.7,
+  "horas_oscuras_restantes": 6.8,
+  "texto": "Techo abierto a las 00:01. De 01:00 a 02:00, 96 % de probabilidad de que esté abierto (la previsión decía 86 %). Queda noche útil de 00:01 a 06:48.",
+  "texto_en": "Roof open at 00:01. From 01:00 to 02:00, 96% chance that it is open (the forecast said 86%). Usable night left: 00:01 to 06:48.",
   "version": "nowcast/1"
  }
 }
