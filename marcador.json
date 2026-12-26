@@ -1,9 +1,9 @@
 {
- "generado_utc": "2026-12-26T10:32:29+00:00",
+ "generado_utc": "2026-12-26T22:32:07+00:00",
  "formato": "docs/aprendizaje_continuo.md",
  "salud": {
   "version": 2,
-  "calculado_utc": "2026-12-26T10:32:29+00:00",
+  "calculado_utc": "2026-12-26T22:32:07+00:00",
   "nota": {
    "nivel": "ok",
    "motivo": "BSS +0.87 y acierto 0.93 contra 0.57",
@@ -61,7 +61,7 @@
    "techo": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-26T10:31:38+00:00",
+    "ultima_utc": "2026-12-26T22:31:46+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 37,
     "esperadas_dia": 36,
@@ -79,7 +79,7 @@
    "cloudwatcher": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-26T10:30:35+00:00",
+    "ultima_utc": "2026-12-26T22:30:26+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 38,
     "esperadas_dia": 34,
@@ -97,7 +97,7 @@
    "estacion": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-26T10:30:07+00:00",
+    "ultima_utc": "2026-12-26T22:30:08+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 37,
     "esperadas_dia": 36,
@@ -115,8 +115,8 @@
    "fotometro": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-26T06:52:19+00:00",
-    "edad_h": 3.7,
+    "ultima_utc": "2026-12-26T22:31:15+00:00",
+    "edad_h": 0.0,
     "lecturas_ayer": 800,
     "esperadas_dia": 600,
     "fraccion": 1.33,
@@ -133,8 +133,8 @@
    "allsky": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2026-12-26T10:31:44+00:00",
-    "edad_h": 0.0,
+    "ultima_utc": "2026-12-26T19:01:52+00:00",
+    "edad_h": 3.5,
     "lecturas_ayer": 4429,
     "esperadas_dia": 4800,
     "fraccion": 0.92,
@@ -289,47 +289,63 @@
    ],
    "examen": {
     "nivel": "ok",
-    "motivo": "Comparación de fórmulas: todavía no hay ninguna noche puntuada el mismo día y la víspera; hacen falta 45 para poder recomendar algo.",
-    "fecha": "2026-12-25",
+    "motivo": "Comparación de fórmulas: 1 noche de 45, faltan 44 para poder recomendar algo. De momento, el mismo día la de capas ha acertado 2 de 2 y la publicada (la de la nube total), 2; la víspera, 1 y 1 de 1.",
+    "fecha": "2026-12-26",
     "decision": "faltan_noches",
     "publicada": "vigente",
     "aspirante": "capas",
-    "noches": 0,
-    "faltan": 45,
+    "noches": 1,
+    "faltan": 44,
     "desde": "2026-12-24",
-    "hasta": "2026-12-24",
+    "hasta": "2026-12-25",
     "recomendado_desde": null,
     "por_antelacion": [
      {
       "dias": 0,
+      "noches": 2,
+      "noches_con_horas": 2,
+      "aciertos": {
+       "vigente": 2,
+       "capas": 2
+      },
+      "dif_veredicto": -0.0117,
+      "sin_datos": 0,
+      "brier_hora": {
+       "vigente": 0.0301,
+       "capas": 0.0043
+      },
+      "dif_hora": -0.0257,
+      "errores_estandar": -1.44,
+      "dif_hora_intervalo": [
+       -0.0839,
+       0.0325
+      ]
+     },
+     {
+      "dias": 1,
       "noches": 1,
       "noches_con_horas": 1,
       "aciertos": {
        "vigente": 1,
        "capas": 1
       },
-      "dif_veredicto": -0.0074,
+      "dif_veredicto": 0.0006,
       "sin_datos": 0,
       "brier_hora": {
-       "vigente": 0.0123,
-       "capas": 0.0045
+       "vigente": 0.0021,
+       "capas": 0.0031
       },
-      "dif_hora": -0.0078,
+      "dif_hora": 0.001,
       "errores_estandar": null,
       "dif_hora_intervalo": null
-     },
-     {
-      "dias": 1,
-      "noches": 0,
-      "noches_con_horas": 0
      }
     ],
     "z": 3.25,
     "reajustes": {
      "capas": {
-      "fecha": "2026-12-25",
+      "fecha": "2026-12-26",
       "decision": "se_queda",
-      "razon": "la aspirante no gana por el margen: diferencia +0.0100 de Brier en 14 noches (hace falta <= -0.0060)"
+      "razon": "la aspirante no gana por el margen: diferencia +0.0106 de Brier en 14 noches (hace falta <= -0.0060)"
      }
     }
    }
