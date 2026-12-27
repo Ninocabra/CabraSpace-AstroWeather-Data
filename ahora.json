@@ -1,21 +1,21 @@
 {
- "leido_utc": "2026-12-27T02:01:47+00:00",
+ "leido_utc": "2026-12-27T02:34:11+00:00",
  "sensores": {
-  "allsky_utc": "2026-12-27T02:01:20+00:00",
-  "leido_utc": "2026-12-27T02:01:47+00:00",
-  "medido_utc": "2026-12-27T02:00:08+00:00",
-  "antiguedad_min": 1.7,
+  "allsky_utc": "2026-12-27T02:34:11+00:00",
+  "leido_utc": "2026-12-27T02:34:11+00:00",
+  "medido_utc": "2026-12-27T02:33:07+00:00",
+  "antiguedad_min": 1.1,
   "fresco": true,
-  "temperatura": 10.2,
-  "humedad": 22.0,
-  "punto_rocio": -10.57,
-  "margen_rocio": 20.8,
+  "temperatura": 10.1,
+  "humedad": 21.0,
+  "punto_rocio": -11.23,
+  "margen_rocio": 21.3,
   "riesgo_rocio": "bajo",
-  "viento_ms": 3.055555555555556,
-  "viento_dir": 321.0,
+  "viento_ms": 3.3333333333333335,
+  "viento_dir": 312.0,
   "presion": 854.6,
-  "cielo_ir": -21.87,
-  "cielo_indice": 0.7,
+  "cielo_ir": -22.45,
+  "cielo_indice": 0.4,
   "cielo_fresco": true,
   "cielo_despejado": true,
   "techos_abiertos": 18,
@@ -23,8 +23,8 @@
   "estado_seguridad": "Safe",
   "incompleto": null,
   "del_archivo": {},
-  "cielo_mag_medido": 17.03,
-  "cielo_mag_medido_utc": "2026-12-27T01:31:26+00:00",
+  "cielo_mag_medido": 16.82,
+  "cielo_mag_medido_utc": "2026-12-27T02:01:28+00:00",
   "cielo_mag_instrumento": "TESS stars289"
  },
  "noche_en_curso": {
@@ -36,7 +36,7 @@
    "techos_abiertos": 18,
    "techos_total": 18,
    "seguridad": "Safe",
-   "leido_utc": "2026-12-27T02:01:47+00:00",
+   "leido_utc": "2026-12-27T02:34:11+00:00",
    "antiguedad_min": 0.1
   },
   "prevision_utc": "2026-12-26T20:32:00+00:00",
@@ -44,40 +44,40 @@
    {
     "t_utc": "2026-12-27T02:00:00+00:00",
     "p_publicada": 0.894,
-    "p_corregida": 0.975,
+    "p_corregida": 0.978,
     "seguro_para_abrir": true
    },
    {
     "t_utc": "2026-12-27T03:00:00+00:00",
     "p_publicada": 0.894,
-    "p_corregida": 0.963,
+    "p_corregida": 0.969,
     "seguro_para_abrir": true
    },
    {
     "t_utc": "2026-12-27T04:00:00+00:00",
     "p_publicada": 0.852,
-    "p_corregida": 0.939,
+    "p_corregida": 0.949,
     "seguro_para_abrir": true
    },
    {
     "t_utc": "2026-12-27T05:00:00+00:00",
     "p_publicada": 0.777,
-    "p_corregida": 0.897,
+    "p_corregida": 0.912,
     "seguro_para_abrir": true
    }
   ],
   "ventana": {
-   "desde": "2026-12-27T02:01+00:00",
+   "desde": "2026-12-27T02:34+00:00",
    "hasta": "2026-12-27T05:49+00:00",
-   "p_media": 0.945
+   "p_media": 0.95
   },
-  "probabilidad_restante": 0.963,
+  "probabilidad_restante": 0.969,
   "probabilidad_restante_publicada": 0.894,
-  "horas_esperadas_restantes": 3.6,
-  "horas_esperadas_restantes_publicadas": 3.3,
-  "horas_oscuras_restantes": 3.8,
-  "texto": "Techo abierto a las 03:01. De 04:00 a 05:00, 96 % de probabilidad de que esté abierto (la previsión decía 89 %). Queda noche útil de 03:01 a 06:49.",
-  "texto_en": "Roof open at 03:01. From 04:00 to 05:00, 96% chance that it is open (the forecast said 89%). Usable night left: 03:01 to 06:49.",
+  "horas_esperadas_restantes": 3.1,
+  "horas_esperadas_restantes_publicadas": 2.8,
+  "horas_oscuras_restantes": 3.3,
+  "texto": "Techo abierto a las 03:34. De 04:00 a 05:00, 97 % de probabilidad de que esté abierto (la previsión decía 89 %). Queda noche útil de 03:34 a 06:49.",
+  "texto_en": "Roof open at 03:34. From 04:00 to 05:00, 97% chance that it is open (the forecast said 89%). Usable night left: 03:34 to 06:49.",
   "version": "nowcast/1"
  }
 }
