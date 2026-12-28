@@ -1,113 +1,117 @@
 {
- "leido_utc": "2026-12-28T21:31:35+00:00",
+ "leido_utc": "2026-12-28T22:02:04+00:00",
  "sensores": {
-  "allsky_utc": "2026-12-28T21:31:20+00:00",
-  "leido_utc": "2026-12-28T21:31:35+00:00",
-  "medido_utc": "2026-12-28T21:30:08+00:00",
-  "antiguedad_min": 1.5,
-  "fresco": true,
-  "temperatura": 6.4,
+  "allsky_utc": "2026-12-28T22:01:38+00:00",
+  "leido_utc": "2026-12-28T22:02:04+00:00",
+  "medido_utc": null,
+  "antiguedad_min": null,
+  "fresco": false,
+  "temperatura": 5.630000114440918,
   "humedad": 67.0,
-  "punto_rocio": 0.72,
-  "margen_rocio": 5.7,
-  "riesgo_rocio": "bajo",
-  "viento_ms": 3.055555555555556,
-  "viento_dir": 319.0,
-  "presion": 851.8,
-  "cielo_ir": -19.54,
-  "cielo_indice": -0.2,
+  "punto_rocio": 0.7200000286102295,
+  "margen_rocio": null,
+  "riesgo_rocio": "desconocido",
+  "viento_ms": 3.055555582046509,
+  "viento_dir": null,
+  "presion": 851.7999877929688,
+  "cielo_ir": -19.28,
+  "cielo_indice": -0.5,
   "cielo_fresco": true,
   "cielo_despejado": true,
-  "techos_abiertos": 18,
-  "techos_total": 18,
-  "estado_seguridad": "Safe",
-  "incompleto": null,
-  "del_archivo": {},
-  "cielo_mag_medido": 21.91,
-  "cielo_mag_medido_utc": "2026-12-28T21:01:54+00:00",
+  "techos_abiertos": null,
+  "techos_total": null,
+  "estado_seguridad": null,
+  "incompleto": "Descarga incompleta: falta estaciones meteo, estadística de horas abiertas, techos, registro de seguridad",
+  "techos_estado_archivo": true,
+  "techos_abiertos_archivo": 18,
+  "techos_total_archivo": 18,
+  "del_archivo": {
+   "temperatura": "2026-12-28T22:01:57+00:00",
+   "humedad": "2026-12-28T21:30:08+00:00",
+   "viento_ms": "2026-12-28T21:30:08+00:00",
+   "presion": "2026-12-28T21:30:08+00:00",
+   "punto_rocio": "2026-12-28T21:30:08+00:00",
+   "techos": "2026-12-28T21:31:33+00:00"
+  },
+  "cielo_mag_medido": 21.94,
+  "cielo_mag_medido_utc": "2026-12-28T21:30:56+00:00",
   "cielo_mag_instrumento": "TESS stars289"
  },
  "noche_en_curso": {
   "noche": "2026-12-28",
-  "corregida": true,
-  "motivo": null,
+  "corregida": false,
+  "motivo": "sin_seguridad",
   "observacion": {
    "techo": "abierto",
    "techos_abiertos": 18,
    "techos_total": 18,
-   "seguridad": "Safe",
-   "leido_utc": "2026-12-28T21:31:35+00:00",
-   "antiguedad_min": 0.1
+   "seguridad": null,
+   "leido_utc": "2026-12-28T21:31:33+00:00",
+   "antiguedad_min": 30.7
   },
   "prevision_utc": "2026-12-28T18:31:59+00:00",
   "horas": [
    {
-    "t_utc": "2026-12-28T21:00:00+00:00",
-    "p_publicada": 0.514,
-    "p_corregida": 0.974,
-    "seguro_para_abrir": true
-   },
-   {
     "t_utc": "2026-12-28T22:00:00+00:00",
     "p_publicada": 0.614,
-    "p_corregida": 0.952,
+    "p_corregida": 0.614,
     "seguro_para_abrir": true
    },
    {
     "t_utc": "2026-12-28T23:00:00+00:00",
     "p_publicada": 0.743,
-    "p_corregida": 0.93,
+    "p_corregida": 0.743,
     "seguro_para_abrir": true
    },
    {
     "t_utc": "2026-12-29T00:00:00+00:00",
     "p_publicada": 0.822,
-    "p_corregida": 0.922,
+    "p_corregida": 0.822,
     "seguro_para_abrir": true
    },
    {
     "t_utc": "2026-12-29T01:00:00+00:00",
     "p_publicada": 0.874,
-    "p_corregida": 0.924,
+    "p_corregida": 0.874,
     "seguro_para_abrir": true
    },
    {
     "t_utc": "2026-12-29T02:00:00+00:00",
     "p_publicada": 0.894,
-    "p_corregida": 0.924,
+    "p_corregida": 0.894,
     "seguro_para_abrir": true
    },
    {
     "t_utc": "2026-12-29T03:00:00+00:00",
     "p_publicada": 0.894,
-    "p_corregida": 0.917,
+    "p_corregida": 0.894,
     "seguro_para_abrir": true
    },
    {
     "t_utc": "2026-12-29T04:00:00+00:00",
     "p_publicada": 0.788,
-    "p_corregida": 0.833,
+    "p_corregida": 0.788,
     "seguro_para_abrir": true
    },
    {
     "t_utc": "2026-12-29T05:00:00+00:00",
     "p_publicada": 0.522,
-    "p_corregida": 0.601,
+    "p_corregida": 0.522,
     "seguro_para_abrir": true
    }
   ],
   "ventana": {
-   "desde": "2026-12-28T21:31+00:00",
+   "desde": "2026-12-28T22:02+00:00",
    "hasta": "2026-12-29T05:50+00:00",
-   "p_media": 0.886
+   "p_media": 0.775
   },
-  "probabilidad_restante": 0.952,
+  "probabilidad_restante": 0.894,
   "probabilidad_restante_publicada": 0.894,
-  "horas_esperadas_restantes": 7.4,
-  "horas_esperadas_restantes_publicadas": 6.3,
-  "horas_oscuras_restantes": 8.3,
-  "texto": "Techo abierto a las 22:31. De 23:00 a 00:00, 95 % de probabilidad de que esté abierto (la previsión decía 61 %). Queda noche útil de 22:31 a 06:50.",
-  "texto_en": "Roof open at 22:31. From 23:00 to 00:00, 95% chance that it is open (the forecast said 61%). Usable night left: 22:31 to 06:50.",
+  "horas_esperadas_restantes": 6.0,
+  "horas_esperadas_restantes_publicadas": 6.0,
+  "horas_oscuras_restantes": 7.8,
+  "texto": "Techo abierto a las 22:31, pero falta el dato de seguridad del observatorio a esa hora. Vale la previsión. Queda noche útil de 23:02 a 06:50.",
+  "texto_en": "Roof open at 22:31, but the observatory's safety status at that time is missing. The forecast stands. Usable night left: 23:02 to 06:50.",
   "version": "nowcast/1"
  }
 }
