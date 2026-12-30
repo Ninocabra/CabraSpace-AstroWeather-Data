@@ -71,7 +71,8 @@ tiene sus propias condiciones:
 
 - **[CAMS](https://atmosphere.copernicus.eu/)** (Copernicus) — aerosol y polvo.
 - **[AEMET OpenData](https://opendata.aemet.es/)** — estaciones cercanas.
-- **AstroCamp** — sensores del sitio y estado de los techos.
+- **AstroCamp** — sensores del sitio, estado de los techos y la foto de su
+  cámara todo-cielo (rama `camara`).
 - **[STARS4ALL / TESS](https://tess.stars4all.eu/)** — fotómetro de fondo de
   cielo.
 - **[OpenNGC](https://github.com/mattiaverga/OpenNGC)** (Mattia Verga) — el
@@ -82,7 +83,7 @@ tiene sus propias condiciones:
   BY-SA 4.0**, no bajo la CC BY 4.0 del resto. Nuestra previsión —las horas de
   SNR, las probabilidades, los consejos— sigue siendo CC BY 4.0.
 
-Los datos **en bruto de esas fuentes no se republican aqui**: lo que se publica
+Salvo esa foto, los datos **en bruto de esas fuentes no se republican aqui**: lo que se publica
 es nuestra prevision. Si necesitas la serie original, ve a la fuente.
 
 ## Licencia
@@ -90,6 +91,10 @@ es nuestra prevision. Si necesitas la serie original, ve a la fuente.
 Los datos DERIVADOS de este repositorio (el contenido de `noche.json`) se
 publican bajo **CC BY 4.0** — ver [LICENSE](LICENSE). La atribucion de las
 fuentes de partida es la de arriba y viaja tambien dentro del JSON.
+
+La **foto de la cámara todo-cielo** (rama `camara`) es de AstroCamp y **no entra
+en esa licencia**: aquí solo están las dos últimas, y para usarla hay que
+pedírselo a ellos.
 
 ## Aviso
 
