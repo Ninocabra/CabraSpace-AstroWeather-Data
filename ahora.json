@@ -1,24 +1,24 @@
 {
- "leido_utc": "2026-12-30T17:01:42+00:00",
+ "leido_utc": "2026-12-30T17:31:41+00:00",
  "sensores": {
-  "allsky_utc": "2026-12-30T17:01:39+00:00",
-  "leido_utc": "2026-12-30T17:01:42+00:00",
-  "medido_utc": "2026-12-30T17:00:07+00:00",
+  "allsky_utc": "2026-12-30T17:31:29+00:00",
+  "leido_utc": "2026-12-30T17:31:41+00:00",
+  "medido_utc": "2026-12-30T17:30:06+00:00",
   "antiguedad_min": 1.6,
   "fresco": true,
-  "temperatura": 7.2,
-  "humedad": 47.0,
-  "punto_rocio": -3.36,
-  "margen_rocio": 10.6,
+  "temperatura": 6.5,
+  "humedad": 50.0,
+  "punto_rocio": -3.17,
+  "margen_rocio": 9.7,
   "riesgo_rocio": "bajo",
-  "viento_ms": 4.722222222222222,
-  "viento_dir": 311.0,
+  "viento_ms": 4.444444444444445,
+  "viento_dir": 308.0,
   "presion": 843.6,
-  "cielo_ir": -20.31,
-  "cielo_indice": 0.4,
+  "cielo_ir": -20.71,
+  "cielo_indice": 0.7,
   "cielo_fresco": true,
   "cielo_despejado": true,
-  "techos_abiertos": 17,
+  "techos_abiertos": 18,
   "techos_total": 18,
   "estado_seguridad": "Safe",
   "incompleto": null,
@@ -32,10 +32,10 @@
   "motivo": null,
   "observacion": {
    "techo": "abierto",
-   "techos_abiertos": 17,
+   "techos_abiertos": 18,
    "techos_total": 18,
    "seguridad": "Safe",
-   "leido_utc": "2026-12-30T17:01:42+00:00",
+   "leido_utc": "2026-12-30T17:31:41+00:00",
    "antiguedad_min": 0.1
   },
   "prevision_utc": "2026-12-30T14:01:47+00:00",
@@ -43,7 +43,7 @@
    {
     "t_utc": "2026-12-30T19:00:00+00:00",
     "p_publicada": 0.319,
-    "p_corregida": 0.8,
+    "p_corregida": 0.852,
     "seguro_para_abrir": true
    },
    {
@@ -110,15 +110,15 @@
   "ventana": {
    "desde": "2026-12-30T19:00+00:00",
    "hasta": "2026-12-30T20:00+00:00",
-   "p_media": 0.8
+   "p_media": 0.852
   },
   "probabilidad_restante": 0.0,
   "probabilidad_restante_publicada": 0.0,
-  "horas_esperadas_restantes": 0.8,
+  "horas_esperadas_restantes": 0.9,
   "horas_esperadas_restantes_publicadas": 0.3,
   "horas_oscuras_restantes": 10.9,
-  "texto": "Techo abierto a las 18:01. De 20:00 a 21:00, 80 % de probabilidad de que esté abierto (la previsión decía 32 %). Queda noche útil de 20:00 a 21:00.",
-  "texto_en": "Roof open at 18:01. From 20:00 to 21:00, 80% chance that it is open (the forecast said 32%). Usable night left: 20:00 to 21:00.",
+  "texto": "Techo abierto a las 18:31. De 20:00 a 21:00, 85 % de probabilidad de que esté abierto (la previsión decía 32 %). Queda noche útil de 20:00 a 21:00.",
+  "texto_en": "Roof open at 18:31. From 20:00 to 21:00, 85% chance that it is open (the forecast said 32%). Usable night left: 20:00 to 21:00.",
   "version": "nowcast/1"
  }
 }
