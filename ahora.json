@@ -1,20 +1,20 @@
 {
- "leido_utc": "2027-01-01T20:50:27+00:00",
+ "leido_utc": "2027-01-01T21:01:44+00:00",
  "sensores": {
-  "allsky_utc": "2027-01-01T20:50:24+00:00",
-  "leido_utc": "2027-01-01T20:50:27+00:00",
-  "medido_utc": "2027-01-01T20:49:06+00:00",
-  "antiguedad_min": 1.4,
+  "allsky_utc": "2027-01-01T21:01:26+00:00",
+  "leido_utc": "2027-01-01T21:01:44+00:00",
+  "medido_utc": "2027-01-01T21:00:07+00:00",
+  "antiguedad_min": 1.6,
   "fresco": true,
   "temperatura": 3.8,
   "humedad": 54.0,
   "punto_rocio": -4.65,
   "margen_rocio": 8.4,
   "riesgo_rocio": "bajo",
-  "viento_ms": 3.055555555555556,
-  "viento_dir": 286.0,
-  "presion": 845.4,
-  "cielo_ir": -22.44,
+  "viento_ms": 3.611111111111111,
+  "viento_dir": 272.0,
+  "presion": 845.3,
+  "cielo_ir": -22.06,
   "cielo_indice": 0.1,
   "cielo_fresco": true,
   "cielo_despejado": true,
@@ -23,8 +23,8 @@
   "estado_seguridad": "Safe",
   "incompleto": null,
   "del_archivo": {},
-  "cielo_mag_medido": 21.74,
-  "cielo_mag_medido_utc": "2027-01-01T20:31:15+00:00",
+  "cielo_mag_medido": 21.76,
+  "cielo_mag_medido_utc": "2027-01-01T20:50:16+00:00",
   "cielo_mag_instrumento": "TESS stars289"
  },
  "noche_en_curso": {
@@ -36,17 +36,11 @@
    "techos_abiertos": 18,
    "techos_total": 18,
    "seguridad": "Safe",
-   "leido_utc": "2027-01-01T20:50:27+00:00",
+   "leido_utc": "2027-01-01T21:01:44+00:00",
    "antiguedad_min": 0.1
   },
   "prevision_utc": "2027-01-01T17:01:57+00:00",
   "horas": [
-   {
-    "t_utc": "2027-01-01T20:00:00+00:00",
-    "p_publicada": 0.0,
-    "p_corregida": 0.0,
-    "seguro_para_abrir": false
-   },
    {
     "t_utc": "2027-01-01T21:00:00+00:00",
     "p_publicada": 0.0,
@@ -107,9 +101,9 @@
   "probabilidad_restante_publicada": 0.0,
   "horas_esperadas_restantes": 0.0,
   "horas_esperadas_restantes_publicadas": 0.0,
-  "horas_oscuras_restantes": 9.0,
-  "texto": "Techo abierto a las 21:50. Aun así, de 22:00 a 23:00 la previsión de viento da la hora por cerrada. Ninguna de las horas que quedan llega al 50 %.",
-  "texto_en": "Roof open at 21:50. Even so, from 22:00 to 23:00 the forecast of wind rules that hour out. None of the remaining hours reaches 50%.",
+  "horas_oscuras_restantes": 8.8,
+  "texto": "Techo abierto a las 22:01. Aun así, de 23:00 a 00:00 la previsión de viento da la hora por cerrada. Ninguna de las horas que quedan llega al 50 %.",
+  "texto_en": "Roof open at 22:01. Even so, from 23:00 to 00:00 the forecast of wind rules that hour out. None of the remaining hours reaches 50%.",
   "version": "nowcast/1"
  }
 }
