@@ -1,9 +1,9 @@
 {
- "generado_utc": "2027-01-01T04:02:08+00:00",
+ "generado_utc": "2027-01-01T10:03:05+00:00",
  "formato": "docs/aprendizaje_continuo.md",
  "salud": {
   "version": 2,
-  "calculado_utc": "2027-01-01T04:02:08+00:00",
+  "calculado_utc": "2027-01-01T10:03:05+00:00",
   "nota": {
    "nivel": "ok",
    "motivo": "BSS +0.64 y acierto 0.92 contra 0.62",
@@ -61,7 +61,7 @@
    "techo": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2027-01-01T04:01:38+00:00",
+    "ultima_utc": "2027-01-01T10:01:44+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 35,
     "esperadas_dia": 36,
@@ -79,7 +79,7 @@
    "cloudwatcher": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2027-01-01T04:00:13+00:00",
+    "ultima_utc": "2027-01-01T10:00:28+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 35,
     "esperadas_dia": 34,
@@ -97,7 +97,7 @@
    "estacion": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2027-01-01T04:00:08+00:00",
+    "ultima_utc": "2027-01-01T10:00:07+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 35,
     "esperadas_dia": 36,
@@ -115,8 +115,8 @@
    "fotometro": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2027-01-01T04:01:25+00:00",
-    "edad_h": 0.0,
+    "ultima_utc": "2027-01-01T06:32:00+00:00",
+    "edad_h": 3.5,
     "lecturas_ayer": 794,
     "esperadas_dia": 600,
     "fraccion": 1.32,
@@ -133,8 +133,8 @@
    "allsky": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2027-01-01T03:01:58+00:00",
-    "edad_h": 1.0,
+    "ultima_utc": "2027-01-01T08:02:56+00:00",
+    "edad_h": 2.0,
     "lecturas_ayer": 4164,
     "esperadas_dia": 4800,
     "fraccion": 0.87,
@@ -325,66 +325,66 @@
    ],
    "examen": {
     "nivel": "ok",
-    "motivo": "Comparación de fórmulas: 5 noches de 45, faltan 40 para poder recomendar algo. De momento, el mismo día la de capas ha acertado 6 de 6 y la publicada (la de la nube total), 6; la víspera, 5 y 5 de 5.",
-    "fecha": "2026-12-30",
+    "motivo": "Comparación de fórmulas: 6 noches de 45, faltan 39 para poder recomendar algo. De momento, el mismo día la de capas ha acertado 7 de 7 y la publicada (la de la nube total), 6; la víspera, 5 y 6 de 6.",
+    "fecha": "2027-01-01",
     "decision": "faltan_noches",
     "publicada": "vigente",
     "aspirante": "capas",
-    "noches": 5,
-    "faltan": 40,
+    "noches": 6,
+    "faltan": 39,
     "desde": "2026-12-24",
-    "hasta": "2026-12-29",
+    "hasta": "2026-12-30",
     "recomendado_desde": null,
     "por_antelacion": [
      {
       "dias": 0,
-      "noches": 6,
-      "noches_con_horas": 6,
+      "noches": 7,
+      "noches_con_horas": 7,
       "aciertos": {
        "vigente": 6,
-       "capas": 6
+       "capas": 7
       },
-      "dif_veredicto": -0.034,
+      "dif_veredicto": -0.1474,
       "sin_datos": 0,
       "brier_hora": {
-       "vigente": 0.1024,
-       "capas": 0.0778
+       "vigente": 0.1374,
+       "capas": 0.1107
       },
-      "dif_hora": -0.0246,
-      "errores_estandar": -0.35,
+      "dif_hora": -0.0267,
+      "errores_estandar": -0.45,
       "dif_hora_intervalo": [
-       -0.2508,
-       0.2016
+       -0.218,
+       0.1646
       ]
      },
      {
       "dias": 1,
-      "noches": 5,
-      "noches_con_horas": 5,
+      "noches": 6,
+      "noches_con_horas": 6,
       "aciertos": {
-       "vigente": 5,
+       "vigente": 6,
        "capas": 5
       },
-      "dif_veredicto": -0.0098,
+      "dif_veredicto": 0.0377,
       "sin_datos": 0,
       "brier_hora": {
-       "vigente": 0.0648,
-       "capas": 0.0891
+       "vigente": 0.1123,
+       "capas": 0.1277
       },
-      "dif_hora": 0.0243,
-      "errores_estandar": 1.12,
+      "dif_hora": 0.0155,
+      "errores_estandar": 0.78,
       "dif_hora_intervalo": [
-       -0.0464,
-       0.095
+       -0.049,
+       0.0799
       ]
      }
     ],
     "z": 3.25,
     "reajustes": {
      "capas": {
-      "fecha": "2026-12-30",
+      "fecha": "2027-01-01",
       "decision": "se_queda",
-      "razon": "la aspirante no gana por el margen: diferencia +0.0081 de Brier en 14 noches (hace falta <= -0.0060)"
+      "razon": "la aspirante no gana por el margen: diferencia +0.0055 de Brier en 14 noches (hace falta <= -0.0060)"
      }
     }
    }
