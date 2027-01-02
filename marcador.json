@@ -1,9 +1,9 @@
 {
- "generado_utc": "2027-01-02T01:03:51+00:00",
+ "generado_utc": "2027-01-02T01:32:51+00:00",
  "formato": "docs/aprendizaje_continuo.md",
  "salud": {
   "version": 2,
-  "calculado_utc": "2027-01-02T01:03:51+00:00",
+  "calculado_utc": "2027-01-02T01:32:51+00:00",
   "nota": {
    "nivel": "ok",
    "motivo": "BSS +0.56 y acierto 0.92 contra 0.69",
@@ -61,7 +61,7 @@
    "techo": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2027-01-02T01:01:42+00:00",
+    "ultima_utc": "2027-01-02T01:31:49+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 35,
     "esperadas_dia": 36,
@@ -79,8 +79,8 @@
    "cloudwatcher": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2027-01-02T01:00:15+00:00",
-    "edad_h": 0.1,
+    "ultima_utc": "2027-01-02T01:30:21+00:00",
+    "edad_h": 0.0,
     "lecturas_ayer": 37,
     "esperadas_dia": 34,
     "fraccion": 1.09,
@@ -97,8 +97,8 @@
    "estacion": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2027-01-02T01:00:09+00:00",
-    "edad_h": 0.1,
+    "ultima_utc": "2027-01-02T01:30:07+00:00",
+    "edad_h": 0.0,
     "lecturas_ayer": 35,
     "esperadas_dia": 36,
     "fraccion": 0.97,
@@ -116,7 +116,7 @@
     "nivel": "ok",
     "motivo": "al dia",
     "ultima_utc": "2027-01-02T01:03:32+00:00",
-    "edad_h": 0.0,
+    "edad_h": 0.5,
     "lecturas_ayer": 790,
     "esperadas_dia": 600,
     "fraccion": 1.32,
@@ -134,7 +134,7 @@
     "nivel": "ok",
     "motivo": "al dia",
     "ultima_utc": "2027-01-02T01:03:33+00:00",
-    "edad_h": 0.0,
+    "edad_h": 0.5,
     "lecturas_ayer": 4422,
     "esperadas_dia": 4800,
     "fraccion": 0.92,
@@ -189,10 +189,10 @@
     },
     "aemet_diario": {
      "nivel": "aviso",
-     "motivo": "sin dato nuevo desde el 04-12-2026 19:01 UTC (toca cada 24 h); el trabajo falla: JSONDecodeError",
+     "motivo": "sin dato nuevo desde el 04-12-2026 19:01 UTC (toca cada 24 h); el trabajo falla: ClaveRechazada",
      "de": "fuente",
      "trabajo": "aemet",
-     "error": "JSONDecodeError",
+     "error": "ClaveRechazada",
      "ultima_utc": "2026-12-04T19:01:53+00:00"
     }
    }
