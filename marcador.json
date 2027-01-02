@@ -1,9 +1,9 @@
 {
- "generado_utc": "2027-01-02T03:32:48+00:00",
+ "generado_utc": "2027-01-02T04:02:53+00:00",
  "formato": "docs/aprendizaje_continuo.md",
  "salud": {
   "version": 2,
-  "calculado_utc": "2027-01-02T03:32:48+00:00",
+  "calculado_utc": "2027-01-02T04:02:53+00:00",
   "nota": {
    "nivel": "ok",
    "motivo": "BSS +0.56 y acierto 0.92 contra 0.69",
@@ -61,7 +61,7 @@
    "techo": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2027-01-02T03:31:49+00:00",
+    "ultima_utc": "2027-01-02T04:01:54+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 35,
     "esperadas_dia": 36,
@@ -79,7 +79,7 @@
    "cloudwatcher": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2027-01-02T03:30:47+00:00",
+    "ultima_utc": "2027-01-02T04:00:53+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 37,
     "esperadas_dia": 34,
@@ -97,7 +97,7 @@
    "estacion": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2027-01-02T03:30:07+00:00",
+    "ultima_utc": "2027-01-02T04:00:07+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 35,
     "esperadas_dia": 36,
@@ -116,7 +116,7 @@
     "nivel": "ok",
     "motivo": "al dia",
     "ultima_utc": "2027-01-02T03:01:58+00:00",
-    "edad_h": 0.5,
+    "edad_h": 1.0,
     "lecturas_ayer": 790,
     "esperadas_dia": 600,
     "fraccion": 1.32,
@@ -134,7 +134,7 @@
     "nivel": "ok",
     "motivo": "al dia",
     "ultima_utc": "2027-01-02T01:03:33+00:00",
-    "edad_h": 2.5,
+    "edad_h": 3.0,
     "lecturas_ayer": 4422,
     "esperadas_dia": 4800,
     "fraccion": 0.92,
@@ -165,26 +165,26 @@
     },
     "aemet_horario_7067Y": {
      "nivel": "aviso",
-     "motivo": "sin dato nuevo desde el 05-12-2026 10:00 UTC (toca cada 8 h); el trabajo falla: JSONDecodeError",
+     "motivo": "sin dato nuevo desde el 05-12-2026 10:00 UTC (toca cada 8 h); el trabajo falla: ClaveRechazada",
      "de": "fuente",
      "trabajo": "aemet_horario",
-     "error": "JSONDecodeError",
+     "error": "ClaveRechazada",
      "ultima_utc": "2026-12-05T10:00:00+00:00"
     },
     "aemet_horario_7072Y": {
      "nivel": "aviso",
-     "motivo": "sin dato nuevo desde el 05-12-2026 10:00 UTC (toca cada 8 h); el trabajo falla: JSONDecodeError",
+     "motivo": "sin dato nuevo desde el 05-12-2026 10:00 UTC (toca cada 8 h); el trabajo falla: ClaveRechazada",
      "de": "fuente",
      "trabajo": "aemet_horario",
-     "error": "JSONDecodeError",
+     "error": "ClaveRechazada",
      "ultima_utc": "2026-12-05T10:00:00+00:00"
     },
     "aemet_horario_7066Y": {
      "nivel": "aviso",
-     "motivo": "sin dato nuevo desde el 05-12-2026 11:00 UTC (toca cada 8 h); el trabajo falla: JSONDecodeError",
+     "motivo": "sin dato nuevo desde el 05-12-2026 11:00 UTC (toca cada 8 h); el trabajo falla: ClaveRechazada",
      "de": "fuente",
      "trabajo": "aemet_horario",
-     "error": "JSONDecodeError",
+     "error": "ClaveRechazada",
      "ultima_utc": "2026-12-05T11:00:00+00:00"
     },
     "aemet_diario": {
