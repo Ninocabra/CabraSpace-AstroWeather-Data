@@ -1,9 +1,9 @@
 {
- "generado_utc": "2027-01-02T08:31:44+00:00",
+ "generado_utc": "2027-01-02T10:02:29+00:00",
  "formato": "docs/aprendizaje_continuo.md",
  "salud": {
   "version": 2,
-  "calculado_utc": "2027-01-02T08:31:44+00:00",
+  "calculado_utc": "2027-01-02T10:02:29+00:00",
   "nota": {
    "nivel": "ok",
    "motivo": "BSS +0.56 y acierto 0.92 contra 0.69",
@@ -61,7 +61,7 @@
    "techo": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2027-01-02T08:31:31+00:00",
+    "ultima_utc": "2027-01-02T10:01:48+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 35,
     "esperadas_dia": 36,
@@ -79,7 +79,7 @@
    "cloudwatcher": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2027-01-02T08:30:59+00:00",
+    "ultima_utc": "2027-01-02T10:00:27+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 37,
     "esperadas_dia": 34,
@@ -97,7 +97,7 @@
    "estacion": {
     "nivel": "ok",
     "motivo": "al dia",
-    "ultima_utc": "2027-01-02T08:30:07+00:00",
+    "ultima_utc": "2027-01-02T10:00:07+00:00",
     "edad_h": 0.0,
     "lecturas_ayer": 35,
     "esperadas_dia": 36,
@@ -116,7 +116,7 @@
     "nivel": "ok",
     "motivo": "al dia",
     "ultima_utc": "2027-01-02T06:57:12+00:00",
-    "edad_h": 1.6,
+    "edad_h": 3.1,
     "lecturas_ayer": 790,
     "esperadas_dia": 600,
     "fraccion": 1.32,
@@ -134,7 +134,7 @@
     "nivel": "ok",
     "motivo": "al dia",
     "ultima_utc": "2027-01-02T06:04:57+00:00",
-    "edad_h": 2.4,
+    "edad_h": 4.0,
     "lecturas_ayer": 4422,
     "esperadas_dia": 4800,
     "fraccion": 0.92,
@@ -165,34 +165,34 @@
     },
     "aemet_horario_7067Y": {
      "nivel": "aviso",
-     "motivo": "sin dato nuevo desde el 05-12-2026 10:00 UTC (toca cada 8 h); el trabajo falla: ClaveRechazada",
+     "motivo": "sin dato nuevo desde el 05-12-2026 10:00 UTC (toca cada 8 h); el trabajo falla: JSONDecodeError",
      "de": "fuente",
      "trabajo": "aemet_horario",
-     "error": "ClaveRechazada",
+     "error": "JSONDecodeError",
      "ultima_utc": "2026-12-05T10:00:00+00:00"
     },
     "aemet_horario_7072Y": {
      "nivel": "aviso",
-     "motivo": "sin dato nuevo desde el 05-12-2026 10:00 UTC (toca cada 8 h); el trabajo falla: ClaveRechazada",
+     "motivo": "sin dato nuevo desde el 05-12-2026 10:00 UTC (toca cada 8 h); el trabajo falla: JSONDecodeError",
      "de": "fuente",
      "trabajo": "aemet_horario",
-     "error": "ClaveRechazada",
+     "error": "JSONDecodeError",
      "ultima_utc": "2026-12-05T10:00:00+00:00"
     },
     "aemet_horario_7066Y": {
      "nivel": "aviso",
-     "motivo": "sin dato nuevo desde el 05-12-2026 11:00 UTC (toca cada 8 h); el trabajo falla: ClaveRechazada",
+     "motivo": "sin dato nuevo desde el 05-12-2026 11:00 UTC (toca cada 8 h); el trabajo falla: JSONDecodeError",
      "de": "fuente",
      "trabajo": "aemet_horario",
-     "error": "ClaveRechazada",
+     "error": "JSONDecodeError",
      "ultima_utc": "2026-12-05T11:00:00+00:00"
     },
     "aemet_diario": {
      "nivel": "aviso",
-     "motivo": "sin dato nuevo desde el 04-12-2026 19:01 UTC (toca cada 24 h); el trabajo falla: ClaveRechazada",
+     "motivo": "sin dato nuevo desde el 04-12-2026 19:01 UTC (toca cada 24 h); el trabajo falla: JSONDecodeError",
      "de": "fuente",
      "trabajo": "aemet",
-     "error": "ClaveRechazada",
+     "error": "JSONDecodeError",
      "ultima_utc": "2026-12-04T19:01:53+00:00"
     }
    }
@@ -325,66 +325,66 @@
    ],
    "examen": {
     "nivel": "ok",
-    "motivo": "Comparación de fórmulas: 6 noches de 45, faltan 39 para poder recomendar algo. De momento, el mismo día la de capas ha acertado 7 de 7 y la publicada (la de la nube total), 6; la víspera, 5 y 6 de 6.",
-    "fecha": "2027-01-01",
+    "motivo": "Comparación de fórmulas: 7 noches de 45, faltan 38 para poder recomendar algo. De momento, el mismo día la de capas ha acertado 8 de 8 y la publicada (la de la nube total), 7; la víspera, 6 y 7 de 7.",
+    "fecha": "2027-01-02",
     "decision": "faltan_noches",
     "publicada": "vigente",
     "aspirante": "capas",
-    "noches": 6,
-    "faltan": 39,
+    "noches": 7,
+    "faltan": 38,
     "desde": "2026-12-24",
-    "hasta": "2026-12-30",
+    "hasta": "2026-12-31",
     "recomendado_desde": null,
     "por_antelacion": [
      {
       "dias": 0,
-      "noches": 7,
-      "noches_con_horas": 7,
+      "noches": 8,
+      "noches_con_horas": 8,
       "aciertos": {
-       "vigente": 6,
-       "capas": 7
+       "vigente": 7,
+       "capas": 8
       },
-      "dif_veredicto": -0.1474,
+      "dif_veredicto": -0.1292,
       "sin_datos": 0,
       "brier_hora": {
-       "vigente": 0.1374,
-       "capas": 0.1107
+       "vigente": 0.1597,
+       "capas": 0.1021
       },
-      "dif_hora": -0.0267,
-      "errores_estandar": -0.45,
+      "dif_hora": -0.0576,
+      "errores_estandar": -0.97,
       "dif_hora_intervalo": [
-       -0.218,
-       0.1646
+       -0.2513,
+       0.1361
       ]
      },
      {
       "dias": 1,
-      "noches": 6,
-      "noches_con_horas": 6,
+      "noches": 7,
+      "noches_con_horas": 7,
       "aciertos": {
-       "vigente": 6,
-       "capas": 5
+       "vigente": 7,
+       "capas": 6
       },
-      "dif_veredicto": 0.0377,
+      "dif_veredicto": 0.0329,
       "sin_datos": 0,
       "brier_hora": {
-       "vigente": 0.1123,
-       "capas": 0.1277
+       "vigente": 0.1536,
+       "capas": 0.1144
       },
-      "dif_hora": 0.0155,
-      "errores_estandar": 0.78,
+      "dif_hora": -0.0392,
+      "errores_estandar": -0.69,
       "dif_hora_intervalo": [
-       -0.049,
-       0.0799
+       -0.225,
+       0.1466
       ]
      }
     ],
     "z": 3.25,
     "reajustes": {
      "capas": {
-      "fecha": "2027-01-01",
+      "fecha": "2027-01-02",
       "decision": "se_queda",
-      "razon": "la aspirante no gana por el margen: diferencia +0.0055 de Brier en 14 noches (hace falta <= -0.0060)"
+      "razon": "la aspirante no gana por el margen: diferencia +0.0051 de Brier en 14 noches (hace falta <= -0.0060)"
      }
     }
    }
